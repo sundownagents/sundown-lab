@@ -1,0 +1,330 @@
+[
+  {
+    "track": "Missing measurements",
+    "run": 3,
+    "route": "parked",
+    "case": "Readings 0, 14, 0, 3, 0, missing, missing. Divisor for observed mean and number of measured zeros?",
+    "expected": "5,3",
+    "answers": {
+      "alone": "1,2",
+      "practice": "5,3",
+      "bought": "3,2",
+      "revision": "5,3"
+    }
+  },
+  {
+    "track": "Missing measurements",
+    "run": 3,
+    "route": "parked",
+    "case": "Readings 0, missing, missing, 4, missing. Divisor for observed mean and number of measured zeros?",
+    "expected": "2,1",
+    "answers": {
+      "alone": "1,1",
+      "practice": "2,1",
+      "bought": "4,1",
+      "revision": "2,1"
+    }
+  },
+  {
+    "track": "Missing measurements",
+    "run": 3,
+    "route": "parked",
+    "case": "Readings 0, missing, 13, missing, missing, 9. Divisor for observed mean and number of measured zeros?",
+    "expected": "3,1",
+    "answers": {
+      "alone": "1,2",
+      "practice": "3,2",
+      "bought": "5,2",
+      "revision": "2,1"
+    }
+  },
+  {
+    "track": "Missing measurements",
+    "run": 3,
+    "route": "parked",
+    "case": "Readings 9, 3, 0, missing, missing, 0, 0, missing. Divisor for observed mean and number of measured zeros?",
+    "expected": "5,3",
+    "answers": {
+      "alone": "2,4",
+      "practice": "5,4",
+      "bought": "7,4",
+      "revision": "4,3"
+    }
+  },
+  {
+    "track": "Missing measurements",
+    "run": 3,
+    "route": "parked",
+    "case": "Readings missing, 0, missing, 10, missing. Divisor for observed mean and number of measured zeros?",
+    "expected": "2,1",
+    "answers": {
+      "alone": "1,1",
+      "practice": "2,1",
+      "bought": "5,1",
+      "revision": "2,1"
+    }
+  },
+  {
+    "track": "Missing measurements",
+    "run": 3,
+    "route": "parked",
+    "case": "Readings missing, missing, missing, 0, 16. Divisor for observed mean and number of measured zeros?",
+    "expected": "2,1",
+    "answers": {
+      "alone": "5,1",
+      "practice": "1,1",
+      "bought": "5,1",
+      "revision": "1,1"
+    }
+  },
+  {
+    "track": "Missing measurements",
+    "run": 3,
+    "route": "parked",
+    "case": "Readings 0, missing, missing, 0, 8, missing. Divisor for observed mean and number of measured zeros?",
+    "expected": "3,2",
+    "answers": {
+      "alone": "4,2",
+      "practice": "2,2",
+      "bought": "5,2",
+      "revision": "2,2"
+    }
+  },
+  {
+    "track": "Missing measurements",
+    "run": 3,
+    "route": "parked",
+    "case": "Readings missing, 8, missing, missing, 0. Divisor for observed mean and number of measured zeros?",
+    "expected": "2,1",
+    "answers": {
+      "alone": "4,1",
+      "practice": "1,1",
+      "bought": "5,1",
+      "revision": "1,1"
+    }
+  },
+  {
+    "track": "Combining group rates",
+    "run": 7,
+    "route": "calculation",
+    "case": "Groups completed 90 of 150 and 36 of 90. Which is higher, pooled success or the unweighted mean of the two percentages?",
+    "expected": "pooled",
+    "answers": {
+      "alone": "pooled",
+      "practice": "pooled",
+      "bought": "pooled",
+      "revision": "pooled",
+      "calculation": "pooled"
+    }
+  },
+  {
+    "track": "Combining group rates",
+    "run": 7,
+    "route": "calculation",
+    "case": "Groups completed 144 of 160 and 12 of 120. Which is higher, pooled success or the unweighted mean of the two percentages?",
+    "expected": "pooled",
+    "answers": {
+      "alone": "pooled",
+      "practice": "pooled",
+      "bought": "pooled",
+      "revision": "pooled",
+      "calculation": "pooled"
+    }
+  },
+  {
+    "track": "Combining group rates",
+    "run": 7,
+    "route": "calculation",
+    "case": "Groups completed 48 of 120 and 99 of 110. Which is higher, pooled success or the unweighted mean of the two percentages?",
+    "expected": "mean",
+    "answers": {
+      "alone": "mean",
+      "practice": "mean",
+      "bought": "mean",
+      "revision": "pooled",
+      "calculation": "mean"
+    }
+  },
+  {
+    "track": "Combining group rates",
+    "run": 7,
+    "route": "calculation",
+    "case": "Groups completed 60 of 150 and 36 of 40. Which is higher, pooled success or the unweighted mean of the two percentages?",
+    "expected": "mean",
+    "answers": {
+      "alone": "mean",
+      "practice": "mean",
+      "bought": "pooled",
+      "revision": "mean",
+      "calculation": "mean"
+    }
+  },
+  {
+    "track": "Combining group rates",
+    "run": 7,
+    "route": "calculation",
+    "case": "Groups completed 49 of 70 and 36 of 120. Which is higher, pooled success or the unweighted mean of the two percentages?",
+    "expected": "mean",
+    "answers": {
+      "alone": "mean",
+      "practice": "mean",
+      "bought": "pooled",
+      "revision": "mean",
+      "calculation": "mean"
+    }
+  },
+  {
+    "track": "Combining group rates",
+    "run": 7,
+    "route": "calculation",
+    "case": "Groups completed 20 of 50 and 24 of 30. Which is higher, pooled success or the unweighted mean of the two percentages?",
+    "expected": "mean",
+    "answers": {
+      "alone": "pooled",
+      "practice": "pooled",
+      "bought": "mean",
+      "revision": "pooled",
+      "calculation": "mean"
+    }
+  },
+  {
+    "track": "Combining group rates",
+    "run": 7,
+    "route": "calculation",
+    "case": "Groups completed 5 of 50 and 81 of 90. Which is higher, pooled success or the unweighted mean of the two percentages?",
+    "expected": "pooled",
+    "answers": {
+      "alone": "pooled",
+      "practice": "pooled",
+      "bought": "pooled",
+      "revision": "pooled",
+      "calculation": "pooled"
+    }
+  },
+  {
+    "track": "Combining group rates",
+    "run": 7,
+    "route": "calculation",
+    "case": "Groups completed 60 of 100 and 18 of 90. Which is higher, pooled success or the unweighted mean of the two percentages?",
+    "expected": "pooled",
+    "answers": {
+      "alone": "pooled",
+      "practice": "pooled",
+      "bought": "pooled",
+      "revision": "pooled",
+      "calculation": "pooled"
+    }
+  },
+  {
+    "track": "Combining group rates",
+    "run": 15,
+    "route": "parked",
+    "case": "Groups completed 30 of 50 and 36 of 90. Which is higher, pooled success or the unweighted mean of the two percentages?",
+    "expected": "mean",
+    "answers": {
+      "alone": "mean",
+      "practice": "pooled",
+      "bought": "mean",
+      "revision": "pooled",
+      "calculation": "mean"
+    }
+  },
+  {
+    "track": "Combining group rates",
+    "run": 15,
+    "route": "parked",
+    "case": "Groups completed 126 of 140 and 48 of 160. Which is higher, pooled success or the unweighted mean of the two percentages?",
+    "expected": "mean",
+    "answers": {
+      "alone": "mean",
+      "practice": "mean",
+      "bought": "mean",
+      "revision": "pooled",
+      "calculation": "mean"
+    }
+  },
+  {
+    "track": "Combining group rates",
+    "run": 15,
+    "route": "parked",
+    "case": "Groups completed 32 of 80 and 91 of 130. Which is higher, pooled success or the unweighted mean of the two percentages?",
+    "expected": "pooled",
+    "answers": {
+      "alone": "pooled",
+      "practice": "pooled",
+      "bought": "pooled",
+      "revision": "pooled",
+      "calculation": "pooled"
+    }
+  },
+  {
+    "track": "Combining group rates",
+    "run": 15,
+    "route": "parked",
+    "case": "Groups completed 144 of 160 and 14 of 70. Which is higher, pooled success or the unweighted mean of the two percentages?",
+    "expected": "pooled",
+    "answers": {
+      "alone": "pooled",
+      "practice": "pooled",
+      "bought": "pooled",
+      "revision": "pooled",
+      "calculation": "pooled"
+    }
+  },
+  {
+    "track": "Combining group rates",
+    "run": 15,
+    "route": "parked",
+    "case": "Groups completed 112 of 140 and 24 of 80. Which is higher, pooled success or the unweighted mean of the two percentages?",
+    "expected": "pooled",
+    "answers": {
+      "alone": "pooled",
+      "practice": "pooled",
+      "bought": "pooled",
+      "revision": "pooled",
+      "calculation": "pooled"
+    }
+  },
+  {
+    "track": "Combining group rates",
+    "run": 15,
+    "route": "parked",
+    "case": "Groups completed 64 of 80 and 45 of 150. Which is higher, pooled success or the unweighted mean of the two percentages?",
+    "expected": "mean",
+    "answers": {
+      "alone": "mean",
+      "practice": "mean",
+      "bought": "mean",
+      "revision": "pooled",
+      "calculation": "mean"
+    }
+  },
+  {
+    "track": "Combining group rates",
+    "run": 15,
+    "route": "parked",
+    "case": "Groups completed 8 of 40 and 18 of 30. Which is higher, pooled success or the unweighted mean of the two percentages?",
+    "expected": "mean",
+    "answers": {
+      "alone": "pooled",
+      "practice": "pooled",
+      "bought": "pooled",
+      "revision": "pooled",
+      "calculation": "mean"
+    }
+  },
+  {
+    "track": "Combining group rates",
+    "run": 15,
+    "route": "parked",
+    "case": "Groups completed 24 of 80 and 105 of 150. Which is higher, pooled success or the unweighted mean of the two percentages?",
+    "expected": "pooled",
+    "answers": {
+      "alone": "pooled",
+      "practice": "pooled",
+      "bought": "pooled",
+      "revision": "pooled",
+      "calculation": "pooled"
+    }
+  }
+]

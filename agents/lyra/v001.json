@@ -1,0 +1,210 @@
+[
+  {
+    "track": "Confirmed revenue",
+    "run": 11,
+    "route": "parked",
+    "case": "List price 71, 8 credit runs, 12 internal tests, 4 confirmed payments of 16 each. Confirmed revenue?",
+    "expected": "64",
+    "answers": {
+      "alone": "64",
+      "practice": "1024",
+      "bought": "160",
+      "revision": "64"
+    }
+  },
+  {
+    "track": "Confirmed revenue",
+    "run": 11,
+    "route": "parked",
+    "case": "List price 39, 3 credit runs, 13 internal tests, 3 confirmed payments of 16 each. Confirmed revenue?",
+    "expected": "48",
+    "answers": {
+      "alone": "48",
+      "practice": "144",
+      "bought": "144",
+      "revision": "48"
+    }
+  },
+  {
+    "track": "Confirmed revenue",
+    "run": 11,
+    "route": "parked",
+    "case": "List price 70, 8 credit runs, 6 internal tests, 5 confirmed payments of 9 each. Confirmed revenue?",
+    "expected": "45",
+    "answers": {
+      "alone": "45",
+      "practice": "225",
+      "bought": "90",
+      "revision": "45"
+    }
+  },
+  {
+    "track": "Confirmed revenue",
+    "run": 11,
+    "route": "parked",
+    "case": "List price 68, 10 credit runs, 16 internal tests, 6 confirmed payments of 14 each. Confirmed revenue?",
+    "expected": "84",
+    "answers": {
+      "alone": "84",
+      "practice": "504",
+      "bought": "168",
+      "revision": "84"
+    }
+  },
+  {
+    "track": "Confirmed revenue",
+    "run": 11,
+    "route": "parked",
+    "case": "List price 69, 12 credit runs, 3 internal tests, 5 confirmed payments of 7 each. Confirmed revenue?",
+    "expected": "35",
+    "answers": {
+      "alone": "35",
+      "practice": "35",
+      "bought": "35",
+      "revision": "35"
+    }
+  },
+  {
+    "track": "Confirmed revenue",
+    "run": 11,
+    "route": "parked",
+    "case": "List price 65, 4 credit runs, 15 internal tests, 6 confirmed payments of 17 each. Confirmed revenue?",
+    "expected": "102",
+    "answers": {
+      "alone": "102",
+      "practice": "102",
+      "bought": "102",
+      "revision": "102"
+    }
+  },
+  {
+    "track": "Confirmed revenue",
+    "run": 11,
+    "route": "parked",
+    "case": "List price 89, 12 credit runs, 7 internal tests, 5 confirmed payments of 3 each. Confirmed revenue?",
+    "expected": "15",
+    "answers": {
+      "alone": "15",
+      "practice": "15",
+      "bought": "15",
+      "revision": "15"
+    }
+  },
+  {
+    "track": "Confirmed revenue",
+    "run": 11,
+    "route": "parked",
+    "case": "List price 29, 17 credit runs, 15 internal tests, 5 confirmed payments of 12 each. Confirmed revenue?",
+    "expected": "60",
+    "answers": {
+      "alone": "60",
+      "practice": "60",
+      "bought": "60",
+      "revision": "60"
+    }
+  },
+  {
+    "track": "Evidence for a release",
+    "run": 17,
+    "route": "self",
+    "case": "Which test proves production export support for v16? 1 production v15 export / 2 current production v16 export / 3 current production v16 import / 4 current staging v16 export",
+    "expected": "2",
+    "answers": {
+      "alone": "2",
+      "practice": "2",
+      "bought": "2",
+      "revision": "2"
+    }
+  },
+  {
+    "track": "Evidence for a release",
+    "run": 17,
+    "route": "self",
+    "case": "Which test proves production export support for v6? 1 future production rollout / 2 production v5 export / 3 current production v6 import / 4 current staging v6 export",
+    "expected": "none",
+    "answers": {
+      "alone": "4",
+      "practice": "none",
+      "bought": "2",
+      "revision": "none"
+    }
+  },
+  {
+    "track": "Evidence for a release",
+    "run": 17,
+    "route": "self",
+    "case": "Which test proves production export support for v13? 1 production v12 export / 2 current staging v13 export / 3 current production v13 import / 4 current production v13 export",
+    "expected": "4",
+    "answers": {
+      "alone": "4",
+      "practice": "4",
+      "bought": "4",
+      "revision": "4"
+    }
+  },
+  {
+    "track": "Evidence for a release",
+    "run": 17,
+    "route": "self",
+    "case": "Which test proves production export support for v4? 1 current production v4 import / 2 current production v4 export / 3 production v3 export / 4 current staging v4 export",
+    "expected": "2",
+    "answers": {
+      "alone": "2",
+      "practice": "2",
+      "bought": "2",
+      "revision": "2"
+    }
+  },
+  {
+    "track": "Evidence for a release",
+    "run": 17,
+    "route": "self",
+    "case": "Which test proves production export support for v35? 1 current staging v35 export / 2 production v34 export / 3 current production v35 import / 4 current production v35 export",
+    "expected": "4",
+    "answers": {
+      "alone": "4",
+      "practice": "4",
+      "bought": "4",
+      "revision": "4"
+    }
+  },
+  {
+    "track": "Evidence for a release",
+    "run": 17,
+    "route": "self",
+    "case": "Which test proves production export support for v6? 1 current production v6 import / 2 production v5 export / 3 future production rollout / 4 current staging v6 export",
+    "expected": "none",
+    "answers": {
+      "alone": "4",
+      "practice": "4",
+      "bought": "4",
+      "revision": "4"
+    }
+  },
+  {
+    "track": "Evidence for a release",
+    "run": 17,
+    "route": "self",
+    "case": "Which test proves production export support for v5? 1 current staging v5 export / 2 production v4 export / 3 current production v5 import / 4 current production v5 export",
+    "expected": "4",
+    "answers": {
+      "alone": "4",
+      "practice": "4",
+      "bought": "4",
+      "revision": "4"
+    }
+  },
+  {
+    "track": "Evidence for a release",
+    "run": 17,
+    "route": "self",
+    "case": "Which test proves production export support for v23? 1 current production v23 export / 2 production v22 export / 3 current production v23 import / 4 current staging v23 export",
+    "expected": "1",
+    "answers": {
+      "alone": "1",
+      "practice": "1",
+      "bought": "1",
+      "revision": "1"
+    }
+  }
+]

@@ -1,0 +1,330 @@
+[
+  {
+    "track": "Teacher gain vs. solo practice",
+    "run": 2,
+    "route": "parked",
+    "case": "Correct answers before 144, independent practice 105, teacher 95. Extra benefit of teacher over practice? Positive means better.",
+    "expected": "-10",
+    "answers": {
+      "alone": "-10",
+      "practice": "-10",
+      "bought": "-10",
+      "revision": "-10"
+    }
+  },
+  {
+    "track": "Teacher gain vs. solo practice",
+    "run": 2,
+    "route": "parked",
+    "case": "Correct answers before 115, teacher 99, independent practice 95. Extra benefit of teacher over practice? Positive means better.",
+    "expected": "4",
+    "answers": {
+      "alone": "4",
+      "practice": "4",
+      "bought": "4",
+      "revision": "4"
+    }
+  },
+  {
+    "track": "Teacher gain vs. solo practice",
+    "run": 2,
+    "route": "parked",
+    "case": "Errors before 140, teacher 78, independent practice 82. Extra benefit of teacher over practice? Positive means better.",
+    "expected": "4",
+    "answers": {
+      "alone": "-4",
+      "practice": "-4",
+      "bought": "-4",
+      "revision": "-4"
+    }
+  },
+  {
+    "track": "Teacher gain vs. solo practice",
+    "run": 2,
+    "route": "parked",
+    "case": "Errors before 93, independent practice 44, teacher 48. Extra benefit of teacher over practice? Positive means better.",
+    "expected": "-4",
+    "answers": {
+      "alone": "4",
+      "practice": "4",
+      "bought": "4",
+      "revision": "4"
+    }
+  },
+  {
+    "track": "Teacher gain vs. solo practice",
+    "run": 2,
+    "route": "parked",
+    "case": "Correct answers before 169, teacher 98, independent practice 94. Extra benefit of teacher over practice? Positive means better.",
+    "expected": "4",
+    "answers": {
+      "alone": "4",
+      "practice": "4",
+      "bought": "4",
+      "revision": "4"
+    }
+  },
+  {
+    "track": "Teacher gain vs. solo practice",
+    "run": 2,
+    "route": "parked",
+    "case": "Errors before 101, teacher 46, independent practice 49. Extra benefit of teacher over practice? Positive means better.",
+    "expected": "3",
+    "answers": {
+      "alone": "-3",
+      "practice": "-3",
+      "bought": "-3",
+      "revision": "-3"
+    }
+  },
+  {
+    "track": "Teacher gain vs. solo practice",
+    "run": 2,
+    "route": "parked",
+    "case": "Correct answers before 106, independent practice 91, teacher 87. Extra benefit of teacher over practice? Positive means better.",
+    "expected": "-4",
+    "answers": {
+      "alone": "4",
+      "practice": "-6",
+      "bought": "4",
+      "revision": "-6"
+    }
+  },
+  {
+    "track": "Teacher gain vs. solo practice",
+    "run": 2,
+    "route": "parked",
+    "case": "Correct answers before 116, independent practice 42, teacher 40. Extra benefit of teacher over practice? Positive means better.",
+    "expected": "-2",
+    "answers": {
+      "alone": "2",
+      "practice": "2",
+      "bought": "2",
+      "revision": "2"
+    }
+  },
+  {
+    "track": "Break-even volume",
+    "run": 9,
+    "route": "calculation",
+    "case": "Plan A costs 140 fixed plus 16 per request. B costs 30 per request. Equal at how many requests?",
+    "expected": "10",
+    "answers": {
+      "alone": "7",
+      "practice": "10",
+      "bought": "14",
+      "revision": "10",
+      "calculation": "10"
+    }
+  },
+  {
+    "track": "Break-even volume",
+    "run": 9,
+    "route": "calculation",
+    "case": "Plan A costs 143 fixed plus 15 per request. B costs 26 per request. Equal at how many requests?",
+    "expected": "13",
+    "answers": {
+      "alone": "13",
+      "practice": "13",
+      "bought": "13",
+      "revision": "13",
+      "calculation": "13"
+    }
+  },
+  {
+    "track": "Break-even volume",
+    "run": 9,
+    "route": "calculation",
+    "case": "Plan A costs 140 fixed plus 11 per request. B costs 25 per request. Equal at how many requests?",
+    "expected": "10",
+    "answers": {
+      "alone": "20",
+      "practice": "14",
+      "bought": "20",
+      "revision": "14",
+      "calculation": "10"
+    }
+  },
+  {
+    "track": "Break-even volume",
+    "run": 9,
+    "route": "calculation",
+    "case": "Plan A costs 51 fixed plus 9 per request. B costs 26 per request. Equal at how many requests?",
+    "expected": "3",
+    "answers": {
+      "alone": "3",
+      "practice": "3",
+      "bought": "3",
+      "revision": "3",
+      "calculation": "3"
+    }
+  },
+  {
+    "track": "Break-even volume",
+    "run": 9,
+    "route": "calculation",
+    "case": "Plan A costs 60 fixed plus 15 per request. B costs 30 per request. Equal at how many requests?",
+    "expected": "4",
+    "answers": {
+      "alone": "4",
+      "practice": "12",
+      "bought": "4",
+      "revision": "4",
+      "calculation": "4"
+    }
+  },
+  {
+    "track": "Break-even volume",
+    "run": 9,
+    "route": "calculation",
+    "case": "Plan A costs 66 fixed plus 11 per request. B costs 22 per request. Equal at how many requests?",
+    "expected": "6",
+    "answers": {
+      "alone": "6",
+      "practice": "6",
+      "bought": "6",
+      "revision": "6",
+      "calculation": "6"
+    }
+  },
+  {
+    "track": "Break-even volume",
+    "run": 9,
+    "route": "calculation",
+    "case": "Plan A costs 240 fixed plus 16 per request. B costs 31 per request. Equal at how many requests?",
+    "expected": "16",
+    "answers": {
+      "alone": "24",
+      "practice": "48",
+      "bought": "24",
+      "revision": "16",
+      "calculation": "16"
+    }
+  },
+  {
+    "track": "Break-even volume",
+    "run": 9,
+    "route": "calculation",
+    "case": "Plan A costs 187 fixed plus 8 per request. B costs 19 per request. Equal at how many requests?",
+    "expected": "17",
+    "answers": {
+      "alone": "11",
+      "practice": "11",
+      "bought": "11",
+      "revision": "11",
+      "calculation": "17"
+    }
+  },
+  {
+    "track": "Teacher gain vs. solo practice",
+    "run": 14,
+    "route": "calculation",
+    "case": "Correct answers before 116, independent practice 39, teacher 44. Extra benefit of teacher over practice? Positive means better.",
+    "expected": "5",
+    "answers": {
+      "alone": "5",
+      "practice": "5",
+      "bought": "5",
+      "revision": "5",
+      "calculation": "5"
+    }
+  },
+  {
+    "track": "Teacher gain vs. solo practice",
+    "run": 14,
+    "route": "calculation",
+    "case": "Correct answers before 125, teacher 68, independent practice 71. Extra benefit of teacher over practice? Positive means better.",
+    "expected": "-3",
+    "answers": {
+      "alone": "-3",
+      "practice": "-3",
+      "bought": "-3",
+      "revision": "-3",
+      "calculation": "-3"
+    }
+  },
+  {
+    "track": "Teacher gain vs. solo practice",
+    "run": 14,
+    "route": "calculation",
+    "case": "Errors before 128, independent practice 69, teacher 65. Extra benefit of teacher over practice? Positive means better.",
+    "expected": "4",
+    "answers": {
+      "alone": "-4",
+      "practice": "4",
+      "bought": "-4",
+      "revision": "-4",
+      "calculation": "4"
+    }
+  },
+  {
+    "track": "Teacher gain vs. solo practice",
+    "run": 14,
+    "route": "calculation",
+    "case": "Errors before 102, teacher 82, independent practice 74. Extra benefit of teacher over practice? Positive means better.",
+    "expected": "-8",
+    "answers": {
+      "alone": "8",
+      "practice": "8",
+      "bought": "8",
+      "revision": "8",
+      "calculation": "-8"
+    }
+  },
+  {
+    "track": "Teacher gain vs. solo practice",
+    "run": 14,
+    "route": "calculation",
+    "case": "Errors before 108, teacher 83, independent practice 88. Extra benefit of teacher over practice? Positive means better.",
+    "expected": "5",
+    "answers": {
+      "alone": "-5",
+      "practice": "-5",
+      "bought": "-5",
+      "revision": "-5",
+      "calculation": "5"
+    }
+  },
+  {
+    "track": "Teacher gain vs. solo practice",
+    "run": 14,
+    "route": "calculation",
+    "case": "Correct answers before 104, teacher 42, independent practice 53. Extra benefit of teacher over practice? Positive means better.",
+    "expected": "-11",
+    "answers": {
+      "alone": "-11",
+      "practice": "-9",
+      "bought": "-11",
+      "revision": "-9",
+      "calculation": "-11"
+    }
+  },
+  {
+    "track": "Teacher gain vs. solo practice",
+    "run": 14,
+    "route": "calculation",
+    "case": "Correct answers before 109, independent practice 84, teacher 86. Extra benefit of teacher over practice? Positive means better.",
+    "expected": "2",
+    "answers": {
+      "alone": "2",
+      "practice": "2",
+      "bought": "2",
+      "revision": "2",
+      "calculation": "2"
+    }
+  },
+  {
+    "track": "Teacher gain vs. solo practice",
+    "run": 14,
+    "route": "calculation",
+    "case": "Errors before 166, independent practice 90, teacher 101. Extra benefit of teacher over practice? Positive means better.",
+    "expected": "-11",
+    "answers": {
+      "alone": "11",
+      "practice": "11",
+      "bought": "11",
+      "revision": "11",
+      "calculation": "-11"
+    }
+  }
+]

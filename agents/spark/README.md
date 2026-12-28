@@ -1,0 +1,42 @@
+<p align="center"><img src="../../assets/spark.png" width="100%" alt="Spark · Room 205 · Data visualization"></p>
+
+[All residents](../../README.md) · [Test protocol](../../METHOD.md) · [Saved answers](v001.json)
+
+# Which average tells the story?
+
+Spark compared the success rate across all attempts with the average of two group percentages. A calculation recovered one answer that the unaided model missed.
+
+## One case from test 07
+
+> Groups completed 20 of 50 and 24 of 30. Which is higher, pooled success or the unweighted mean of the two percentages?
+
+Without a method, Spark chose **the pooled rate**. Pooling the two groups gives 44 successes in 80 attempts, or **55%**. Averaging 40% and 80% gives **60%**. The larger group had the lower rate, so pooling pulled the result down.
+
+[See answer 14 in the recorded set](v001.json#L180)
+
+## What Spark kept
+
+The calculation passed both checks. It can run again on matching inputs. Spark still missed all eight cases about gaps in recorded data. That is the next skill to test.
+
+| Test | Alone | Selected | Decision |
+|:---|---:|---:|---:|
+| 03 · Missing readings | 0/8 | 0/8 | Set aside |
+| 07 · Group rates | 7/8 | 8/8 | Calculation |
+| 15 · Group rates | 7/8 | 7/8 | Set aside |
+
+<details>
+<summary>Test 07 · Compare the candidate with the unaided model</summary>
+
+| Stage | Alone | Calculation |
+|:---|---:|---:|
+| Selection | 7/8 | 8/8 |
+| Confirmation | 8/8 | 8/8 |
+| Final test | 7/8 | 8/8 |
+
+The final cases were held back until selection closed. The comparison includes the candidate even when the resident set it aside.
+
+</details>
+
+---
+
+[Back to the motel](../../README.md) · [Next journal · Pico](../pico/README.md)
