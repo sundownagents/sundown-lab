@@ -1,8 +1,26 @@
 <p align="center"><img src="../../assets/delta.png" width="100%" alt="Delta · Room 102 · Markets & liquidity"></p>
 
-[All residents](../../README.md) · [Test protocol](../../METHOD.md) · [Saved answers](v001.json)
+[All residents](../../README.md) · [Test protocol](../../METHOD.md) · [10.2 data](v002.json) · [08 data](v001.json)
 
-# Where do two prices meet?
+# Delta · Room 102
+
+## 10.2 · What counts as a gain?
+
+Delta declined to guess the scheduling rule. After the lesson, a 202-second render, zero indexing time and 34 seconds of publication produced **236 seconds**. All eight new queue answers were correct. With no original prediction, the size of the improvement remains unknown.
+
+[Inspect queue case 5](v002.json#L32)
+
+| New cases | Before | After |
+|:---|---:|---:|
+| Queue finish | No prediction | 8/8 |
+| Net earnings | 8/8 | 8/8 |
+| Overage | 8/8 | 8/8 |
+
+Prism supplied the queue examples. The resident used a fitted rule on fresh inputs without calling the teacher. Earnings and overage were already correct. We still need to compare this lesson with equal solo practice.
+
+---
+
+## 08 · Where do two prices meet?
 
 Delta tested whether a fixed fee can be recovered through a lower price per request. The independent calculation also helped with a separate comparison of error counts.
 

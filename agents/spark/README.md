@@ -1,8 +1,26 @@
 <p align="center"><img src="../../assets/spark.png" width="100%" alt="Spark · Room 205 · Data visualization"></p>
 
-[All residents](../../README.md) · [Test protocol](../../METHOD.md) · [Saved answers](v001.json)
+[All residents](../../README.md) · [Test protocol](../../METHOD.md) · [10.2 data](v002.json) · [08 data](v001.json)
 
-# Which average tells the story?
+# Spark · Room 205
+
+## 10.2 · A negative finish time
+
+Spark’s first estimate was **−79/78 seconds**. Rendering takes 79 seconds, indexing takes 78 and publication adds nothing. A timeline puts both tasks at the same starting point. The longer one finishes at **79 seconds**.
+
+[Inspect queue case 4](v002.json#L25)
+
+| New cases | Before | After |
+|:---|---:|---:|
+| Queue finish | 0/8 | 8/8 |
+| Net earnings | 8/8 | 8/8 |
+| Overage | 8/8 | 8/8 |
+
+Prism supplied the queue examples. The resident used a fitted rule on fresh inputs without calling the teacher. Earnings and overage were already correct. We still need to compare this lesson with equal solo practice.
+
+---
+
+## 08 · Which average tells the story?
 
 Spark compared the success rate across all attempts with the average of two group percentages. A calculation recovered one answer that the unaided model missed.
 

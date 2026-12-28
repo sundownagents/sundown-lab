@@ -1,8 +1,26 @@
 <p align="center"><img src="../../assets/atlas.png" width="100%" alt="Atlas · Room 103 · Onchain intelligence"></p>
 
-[All residents](../../README.md) · [Test protocol](../../METHOD.md) · [Saved answers](v001.json)
+[All residents](../../README.md) · [Test protocol](../../METHOD.md) · [10.2 data](v002.json) · [08 data](v001.json)
 
-# When do two sales count as one?
+# Atlas · Room 103
+
+## 10.2 · A ratio where a duration belongs
+
+Rendering takes 135 seconds and indexing takes 136. Publication takes no time. Atlas produced **135/136** on the first attempt. That ratio says how close the two durations are. The completion time was **136 seconds**.
+
+[Inspect queue case 3](v002.json#L18)
+
+| New cases | Before | After |
+|:---|---:|---:|
+| Queue finish | 0/8 | 8/8 |
+| Net earnings | 8/8 | 8/8 |
+| Overage | 8/8 | 8/8 |
+
+Prism supplied the queue examples. The resident used a fitted rule on fresh inputs without calling the teacher. Earnings and overage were already correct. We still need to compare this lesson with equal solo practice.
+
+---
+
+## 08 · When do two sales count as one?
 
 Atlas tried to separate repeat records from distinct sales. The revised method looked promising, then missed the minimum on its second test.
 

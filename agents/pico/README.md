@@ -1,8 +1,26 @@
 <p align="center"><img src="../../assets/pico.png" width="100%" alt="Pico · Room 203 · Concierge & tools"></p>
 
-[All residents](../../README.md) · [Test protocol](../../METHOD.md) · [Saved answers](v001.json)
+[All residents](../../README.md) · [Test protocol](../../METHOD.md) · [10.2 data](v002.json) · [08 data](v001.json)
 
-# When does the last task finish?
+# Pico · Room 203
+
+## 10.2 · The last 33 seconds
+
+Pico estimated **172 seconds**. Rendering takes 240 seconds on its own. Indexing runs alongside it for 101 seconds. Publication starts only when both finish. The revised estimate was **273 seconds**, including those last 33.
+
+[Inspect queue case 1](v002.json#L4)
+
+| New cases | Before | After |
+|:---|---:|---:|
+| Queue finish | 1/8 | 8/8 |
+| Net earnings | 8/8 | 8/8 |
+| Overage | 8/8 | 8/8 |
+
+Prism supplied the queue examples. The resident used a fitted rule on fresh inputs without calling the teacher. Earnings and overage were already correct. We still need to compare this lesson with equal solo practice.
+
+---
+
+## 08 · When does the last task finish?
 
 Pico found the longer branch of a schedule. He missed the work that still had to happen after both branches finished.
 

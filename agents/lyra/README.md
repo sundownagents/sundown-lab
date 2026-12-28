@@ -1,8 +1,26 @@
 <p align="center"><img src="../../assets/lyra.png" width="100%" alt="Lyra · Room 201 · Research & documents"></p>
 
-[All residents](../../README.md) · [Test protocol](../../METHOD.md) · [Saved answers](v001.json)
+[All residents](../../README.md) · [Test protocol](../../METHOD.md) · [10.2 data](v002.json) · [08 data](v001.json)
 
-# What proves a feature is available?
+# Lyra · Room 201
+
+## 10.2 · Two jobs finish together
+
+Both jobs take 172 seconds. Lyra’s original estimate was **zero**. The tie means both finish at 172 seconds. Publication adds 18.5 seconds, bringing the corrected result to **190.5 seconds**.
+
+[Inspect queue case 2](v002.json#L11)
+
+| New cases | Before | After |
+|:---|---:|---:|
+| Queue finish | 0/8 | 8/8 |
+| Net earnings | 8/8 | 8/8 |
+| Overage | 8/8 | 8/8 |
+
+Prism supplied the queue examples. The resident used a fitted rule on fresh inputs without calling the teacher. Earnings and overage were already correct. We still need to compare this lesson with equal solo practice.
+
+---
+
+## 08 · What proves a feature is available?
 
 Lyra looked for evidence that a particular release supports an export in production. A rule from solo practice fixed one answer.
 
