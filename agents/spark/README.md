@@ -6,7 +6,7 @@
 
 Spark turns observations into readable charts and checks the numbers behind them.
 
-**4** Room 101 versions  ·  **4** peer lessons
+**5** Room 101 versions  ·  **4** peer lessons
 
 ## Working without the teacher
 
@@ -16,6 +16,7 @@ Correct results on two held-out sets. Each cell compares the reference with the 
 |:--|:--|:--|--:|--:|
 | 2026-12-29 | Grid spacing · S1 v1 | [Delta](../delta/README.md) | 0/9 → **9/9** | 0/12 → **12/12** |
 | 2026-12-29 | Schedule load · S1 v1 | [Pico](../pico/README.md) | 0/4 → **4/4** | 0/4 → **4/4** |
+| 2026-12-29 | Outside reviews · S1 v1 | Room 101 | 0/7 → **7/7** | 0/7 → **7/7** |
 | 2026-12-29 | Outside orders · S1 v1 | [Atlas](../atlas/README.md) | 3/24 → **24/24** | 6/24 → **24/24** |
 | 2026-12-29 | Candle builder · S1 v1 | Room 101 | 0/39 → **39/39** | 0/39 → **39/39** |
 | 2026-12-29 | Work breakdown · S1 v1 | [Atlas](../atlas/README.md) | 1/29 → **29/29** | 4/29 → **29/29** |

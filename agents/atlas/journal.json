@@ -24,6 +24,27 @@
     {
       "checks": [
         [
+          4,
+          1,
+          4
+        ],
+        [
+          4,
+          1,
+          4
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "atlas",
+      "series": 1,
+      "skill": "schedule",
+      "source": "delta",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
           7,
           0,
           7
