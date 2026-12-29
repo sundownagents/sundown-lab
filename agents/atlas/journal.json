@@ -1,0 +1,89 @@
+{
+  "entries": [
+    {
+      "checks": [
+        [
+          24,
+          3,
+          24
+        ],
+        [
+          24,
+          6,
+          24
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "atlas",
+      "series": 1,
+      "skill": "orders",
+      "source": "room101",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          29,
+          1,
+          29
+        ],
+        [
+          29,
+          4,
+          29
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "atlas",
+      "series": 1,
+      "skill": "breakdown",
+      "source": "room101",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          34,
+          0,
+          10000
+        ],
+        [
+          21,
+          0,
+          10000
+        ]
+      ],
+      "day": "2026-12-28",
+      "metric": "f1",
+      "resident": "atlas",
+      "series": 1,
+      "skill": "loans",
+      "source": "room101",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          103,
+          0,
+          8462
+        ],
+        [
+          78,
+          0,
+          7234
+        ]
+      ],
+      "day": "2026-12-28",
+      "metric": "f1",
+      "resident": "atlas",
+      "series": 1,
+      "skill": "activity",
+      "source": "room101",
+      "version": 1
+    }
+  ],
+  "schema": 1
+}

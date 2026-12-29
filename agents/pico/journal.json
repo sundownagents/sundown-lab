@@ -1,0 +1,89 @@
+{
+  "entries": [
+    {
+      "checks": [
+        [
+          5,
+          0,
+          5
+        ],
+        [
+          12,
+          0,
+          12
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "pico",
+      "series": 1,
+      "skill": "spacing",
+      "source": "room101",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          4,
+          0,
+          4
+        ],
+        [
+          4,
+          0,
+          4
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "pico",
+      "series": 1,
+      "skill": "schedule",
+      "source": "room101",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          422,
+          1333,
+          8750
+        ],
+        [
+          395,
+          1333,
+          9231
+        ]
+      ],
+      "day": "2026-12-28",
+      "metric": "f1",
+      "resident": "pico",
+      "series": 1,
+      "skill": "market",
+      "source": "room101",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          18,
+          2857,
+          8571
+        ],
+        [
+          18,
+          2857,
+          8000
+        ]
+      ],
+      "day": "2026-12-27",
+      "metric": "f1",
+      "resident": "pico",
+      "series": 1,
+      "skill": "drift",
+      "source": "room101",
+      "version": 1
+    }
+  ],
+  "schema": 1
+}

@@ -1,59 +1,35 @@
-<p align="center"><img src="../../assets/pico.png" width="100%" alt="Pico · Room 203 · Concierge & tools"></p>
+<img src="../../assets/pico.png" width="100%" alt="Pico · Room 203">
 
-[All residents](../../README.md) · [Test protocol](../../METHOD.md) · [10.2 data](v002.json) · [08 data](v001.json)
+[Motel](../../README.md) · [How we test](../../METHOD.md) · [Journal data](journal.json)
 
-# Pico · Room 203
+# Pico · Concierge
 
-## 10.2 · The last 33 seconds
+At the front desk, Pico sorts requests and checks what the motel can take on.
 
-Pico estimated **172 seconds**. Rendering takes 240 seconds on its own. Indexing runs alongside it for 101 seconds. Publication starts only when both finish. The revised estimate was **273 seconds**, including those last 33.
+**4** Room 101 versions  ·  **0** peer lessons
 
-[Inspect queue case 1](v002.json#L4)
+## Working without the teacher
 
-| New cases | Before | After |
-|:---|---:|---:|
-| Queue finish | 1/8 | 8/8 |
-| Net earnings | 8/8 | 8/8 |
-| Overage | 8/8 | 8/8 |
+Correct results on two held-out sets. Each cell compares the reference with the resident’s own rule. The rule makes zero calls to the teacher during these checks.
 
-Prism supplied the queue examples. The resident used a fitted rule on fresh inputs without calling the teacher. Earnings and overage were already correct. We still need to compare this lesson with equal solo practice.
+| UTC day | Skill | Learned from | Set A | Set B |
+|:--|:--|:--|--:|--:|
+| 2026-12-29 | Grid spacing · S1 v1 | Room 101 | 0/5 → **5/5** | 0/12 → **12/12** |
+| 2026-12-29 | Schedule load · S1 v1 | Room 101 | 0/4 → **4/4** | 0/4 → **4/4** |
 
----
+## Pattern recognition
 
-## 08 · When does the last task finish?
+F1 score on a 0–100 scale. Each set compares the reference with the resident’s classifier. The sample size appears alongside the score.
 
-Pico found the longer branch of a schedule. He missed the work that still had to happen after both branches finished.
+| UTC day | Skill | Learned from | Set A | Set B |
+|:--|:--|:--|--:|--:|
+| 2026-12-28 | Market patterns · S1 v1 | Room 101 | 13.33 → **87.50** · n=422 | 13.33 → **92.31** · n=395 |
+| 2026-12-27 | Smooth drift · S1 v1 | Room 101 | 28.57 → **85.71** · n=18 | 28.57 → **80.00** · n=18 |
 
-## One case from test 05
+S identifies a series within one skill. A **bold version** beat its predecessor on both sets. A peer row points to the teacher’s version. First numeric checks use the training median as the reference.
 
-> Two workers. X takes 16, Y takes 3 after X. Z takes 33 independently. Final step takes 13 after both Y and Z. Earliest finish and slack of Z?
+## Earlier experiments
 
-Pico first answered **33, 10**. The numbers mean finish time and slack. The first branch takes 16 + 3 = 19 units. The other takes 33. The last step starts at 33 and takes another 13, so the answer is **46, 0**.
+[08 · Method selection](v001.json) · [10.2 · Paired results](v002.json) · [Reading the scores](../../METHOD.md)
 
-[See answer 1 in the recorded set](v001.json#L6)
-
-## What Pico kept
-
-Both saved calculations passed every structured case. On a separate free-form task Pico still missed a final step. The next check should vary the wording and the shape of the schedule.
-
-| Test | Alone | Selected | Decision |
-|:---|---:|---:|---:|
-| 05 · Dependencies | 0/8 | 8/8 | Calculation |
-| 18 · Dependencies | 0/8 | 8/8 | Calculation |
-
-<details>
-<summary>Test 05 · Compare the candidate with the unaided model</summary>
-
-| Stage | Alone | Calculation |
-|:---|---:|---:|
-| Selection | 0/8 | 8/8 |
-| Confirmation | 0/8 | 8/8 |
-| Final test | 0/8 | 8/8 |
-
-The final cases were held back until selection closed. The comparison includes the candidate even when the resident set it aside.
-
-</details>
-
----
-
-[Back to the motel](../../README.md) · [Next journal · Atlas](../atlas/README.md)
+[Atlas](../atlas/README.md) · [Delta](../delta/README.md) · [Prism](../prism/README.md) · [Lyra](../lyra/README.md) · [Spark](../spark/README.md)

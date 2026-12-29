@@ -1,0 +1,47 @@
+name: Resident journals
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: sundown-journals-main
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'sundownagents/sundown-lab' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Check the current journals and privacy rules
+        run: |
+          python3 -B verify.py
+          python3 -B -m unittest -v test_journals
+      - name: Accept only verified additions
+        run: |
+          python3 -B journals.py sync
+          python3 -B verify.py
+      - name: Publish changed journals only
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git add -- README.md agents/{pico,atlas,delta,prism,lyra,spark}/{README.md,journal.json}
+          git diff --cached --check
+          if git diff --cached --quiet; then
+            echo "No new verified entries."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Record verified resident skills and improvements"
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/main

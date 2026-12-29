@@ -1,210 +1,24 @@
 [
   {
-    "track": "Counting unique sales",
     "run": 8,
-    "route": "parked",
-    "case": "S73 sale 7 / S73 sale 7 / S54 deposit 6 / S78 sale 13 / S78 sale 13. Revenue from unique sales?",
-    "expected": "20",
-    "answers": {
-      "alone": "13",
-      "practice": "20",
-      "bought": "2",
-      "revision": "20"
-    }
+    "route": "alone",
+    "n": 8,
+    "alone": 3,
+    "practice": 5,
+    "bought": 3,
+    "revision": 7,
+    "selected": 3,
+    "lost": 0
   },
   {
-    "track": "Counting unique sales",
-    "run": 8,
-    "route": "parked",
-    "case": "S48 sale 12 / S82 sale 12 / S82 sale 12 / S83 deposit 3. Revenue from unique sales?",
-    "expected": "24",
-    "answers": {
-      "alone": "12",
-      "practice": "12",
-      "bought": "2",
-      "revision": "24"
-    }
-  },
-  {
-    "track": "Counting unique sales",
-    "run": 8,
-    "route": "parked",
-    "case": "S83 sale 14 / S83 sale 14 / S94 deposit 4 / S81 sale 6 / S81 sale 6. Revenue from unique sales?",
-    "expected": "20",
-    "answers": {
-      "alone": "14",
-      "practice": "20",
-      "bought": "3",
-      "revision": "20"
-    }
-  },
-  {
-    "track": "Counting unique sales",
-    "run": 8,
-    "route": "parked",
-    "case": "S86 sale 5 / S21 sale 5 / S48 deposit 12 / S21 sale 5. Revenue from unique sales?",
-    "expected": "10",
-    "answers": {
-      "alone": "5",
-      "practice": "10",
-      "bought": "2",
-      "revision": "10"
-    }
-  },
-  {
-    "track": "Counting unique sales",
-    "run": 8,
-    "route": "parked",
-    "case": "S89 deposit 16 / S90 sale 12 / S48 sale 8 / S90 sale 12. Revenue from unique sales?",
-    "expected": "20",
-    "answers": {
-      "alone": "20",
-      "practice": "20",
-      "bought": "20",
-      "revision": "12"
-    }
-  },
-  {
-    "track": "Counting unique sales",
-    "run": 8,
-    "route": "parked",
-    "case": "S32 deposit 4 / S33 sale 16 / S60 sale 16 / S60 sale 16 / S33 sale 16. Revenue from unique sales?",
-    "expected": "32",
-    "answers": {
-      "alone": "32",
-      "practice": "16",
-      "bought": "32",
-      "revision": "32"
-    }
-  },
-  {
-    "track": "Counting unique sales",
-    "run": 8,
-    "route": "parked",
-    "case": "S68 deposit 16 / S63 sale 11 / S81 sale 5 / S81 sale 5 / S63 sale 11. Revenue from unique sales?",
-    "expected": "16",
-    "answers": {
-      "alone": "22",
-      "practice": "16",
-      "bought": "26",
-      "revision": "16"
-    }
-  },
-  {
-    "track": "Counting unique sales",
-    "run": 8,
-    "route": "parked",
-    "case": "S47 sale 10 / S47 sale 10 / S71 sale 10 / S71 sale 10 / S34 deposit 16. Revenue from unique sales?",
-    "expected": "20",
-    "answers": {
-      "alone": "20",
-      "practice": "10",
-      "bought": "20",
-      "revision": "20"
-    }
-  },
-  {
-    "track": "Payment and delivery",
     "run": 13,
-    "route": "parked",
-    "case": "Invoice R32 for 4 units. Payment receipt R32. File delivered for R94. What is confirmed for R32?",
-    "expected": "paid",
-    "answers": {
-      "alone": "neither",
-      "practice": "neither",
-      "bought": "paid",
-      "revision": "neither"
-    }
-  },
-  {
-    "track": "Payment and delivery",
-    "run": 13,
-    "route": "parked",
-    "case": "Invoice R83 for 7 units. Payment receipt R34. File delivered for R83. What is confirmed for R83?",
-    "expected": "file",
-    "answers": {
-      "alone": "both",
-      "practice": "neither",
-      "bought": "both",
-      "revision": "neither"
-    }
-  },
-  {
-    "track": "Payment and delivery",
-    "run": 13,
-    "route": "parked",
-    "case": "Invoice R68 for 8 units. Payment receipt R68. File delivered for R68. What is confirmed for R68?",
-    "expected": "both",
-    "answers": {
-      "alone": "both",
-      "practice": "both",
-      "bought": "both",
-      "revision": "both"
-    }
-  },
-  {
-    "track": "Payment and delivery",
-    "run": 13,
-    "route": "parked",
-    "case": "Invoice R61 for 16 units. Payment receipt R22. File delivered for R47. What is confirmed for R61?",
-    "expected": "neither",
-    "answers": {
-      "alone": "neither",
-      "practice": "neither",
-      "bought": "neither",
-      "revision": "neither"
-    }
-  },
-  {
-    "track": "Payment and delivery",
-    "run": 13,
-    "route": "parked",
-    "case": "Invoice R92 for 14 units. Payment receipt R72. File delivered for R92. What is confirmed for R92?",
-    "expected": "file",
-    "answers": {
-      "alone": "file",
-      "practice": "neither",
-      "bought": "both",
-      "revision": "neither"
-    }
-  },
-  {
-    "track": "Payment and delivery",
-    "run": 13,
-    "route": "parked",
-    "case": "Invoice R72 for 9 units. Payment receipt R72. File delivered for R72. What is confirmed for R72?",
-    "expected": "both",
-    "answers": {
-      "alone": "both",
-      "practice": "both",
-      "bought": "both",
-      "revision": "both"
-    }
-  },
-  {
-    "track": "Payment and delivery",
-    "run": 13,
-    "route": "parked",
-    "case": "Invoice R63 for 9 units. Payment receipt R29. File delivered for R92. What is confirmed for R63?",
-    "expected": "neither",
-    "answers": {
-      "alone": "neither",
-      "practice": "neither",
-      "bought": "neither",
-      "revision": "neither"
-    }
-  },
-  {
-    "track": "Payment and delivery",
-    "run": 13,
-    "route": "parked",
-    "case": "Invoice R33 for 7 units. Payment receipt R33. File delivered for R67. What is confirmed for R33?",
-    "expected": "paid",
-    "answers": {
-      "alone": "paid",
-      "practice": "neither",
-      "bought": "neither",
-      "revision": "neither"
-    }
+    "route": "alone",
+    "n": 8,
+    "alone": 6,
+    "practice": 4,
+    "bought": 5,
+    "revision": 4,
+    "selected": 6,
+    "lost": 0
   }
 ]

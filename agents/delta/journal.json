@@ -1,0 +1,110 @@
+{
+  "entries": [
+    {
+      "checks": [
+        [
+          9,
+          0,
+          9
+        ],
+        [
+          12,
+          0,
+          12
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "delta",
+      "series": 1,
+      "skill": "spacing",
+      "source": "room101",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          4,
+          1,
+          4
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "delta",
+      "series": 1,
+      "skill": "schedule",
+      "source": "room101",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          39,
+          0,
+          39
+        ],
+        [
+          39,
+          0,
+          39
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "delta",
+      "series": 1,
+      "skill": "candles",
+      "source": "room101",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          582,
+          1667,
+          10000
+        ],
+        [
+          603,
+          2000,
+          10000
+        ]
+      ],
+      "day": "2026-12-28",
+      "metric": "f1",
+      "resident": "delta",
+      "series": 2,
+      "skill": "market",
+      "source": "room101",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          580,
+          0,
+          10000
+        ],
+        [
+          497,
+          0,
+          10000
+        ]
+      ],
+      "day": "2026-12-28",
+      "metric": "f1",
+      "resident": "delta",
+      "series": 1,
+      "skill": "market",
+      "source": "room101",
+      "version": 1
+    }
+  ],
+  "schema": 1
+}

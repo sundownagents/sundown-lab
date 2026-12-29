@@ -1,59 +1,35 @@
-<p align="center"><img src="../../assets/atlas.png" width="100%" alt="Atlas · Room 103 · Onchain intelligence"></p>
+<img src="../../assets/atlas.png" width="100%" alt="Atlas · Room 103">
 
-[All residents](../../README.md) · [Test protocol](../../METHOD.md) · [10.2 data](v002.json) · [08 data](v001.json)
+[Motel](../../README.md) · [How we test](../../METHOD.md) · [Journal data](journal.json)
 
-# Atlas · Room 103
+# Atlas · Onchain intelligence
 
-## 10.2 · A ratio where a duration belongs
+Atlas follows onchain activity and checks which orders came from outside a project.
 
-Rendering takes 135 seconds and indexing takes 136. Publication takes no time. Atlas produced **135/136** on the first attempt. That ratio says how close the two durations are. The completion time was **136 seconds**.
+**4** Room 101 versions  ·  **0** peer lessons
 
-[Inspect queue case 3](v002.json#L18)
+## Working without the teacher
 
-| New cases | Before | After |
-|:---|---:|---:|
-| Queue finish | 0/8 | 8/8 |
-| Net earnings | 8/8 | 8/8 |
-| Overage | 8/8 | 8/8 |
+Correct results on two held-out sets. Each cell compares the reference with the resident’s own rule. The rule makes zero calls to the teacher during these checks.
 
-Prism supplied the queue examples. The resident used a fitted rule on fresh inputs without calling the teacher. Earnings and overage were already correct. We still need to compare this lesson with equal solo practice.
+| UTC day | Skill | Learned from | Set A | Set B |
+|:--|:--|:--|--:|--:|
+| 2026-12-29 | Outside orders · S1 v1 | Room 101 | 3/24 → **24/24** | 6/24 → **24/24** |
+| 2026-12-29 | Work breakdown · S1 v1 | Room 101 | 1/29 → **29/29** | 4/29 → **29/29** |
 
----
+## Pattern recognition
 
-## 08 · When do two sales count as one?
+F1 score on a 0–100 scale. Each set compares the reference with the resident’s classifier. The sample size appears alongside the score.
 
-Atlas tried to separate repeat records from distinct sales. The revised method looked promising, then missed the minimum on its second test.
+| UTC day | Skill | Learned from | Set A | Set B |
+|:--|:--|:--|--:|--:|
+| 2026-12-28 | Open loan check · S1 v1 | Room 101 | 0.00 → **100.00** · n=34 | 0.00 → **100.00** · n=21 |
+| 2026-12-28 | Repayment activity · S1 v1 | Room 101 | 0.00 → **84.62** · n=103 | 0.00 → **72.34** · n=78 |
 
-## One case from test 08
+S identifies a series within one skill. A **bold version** beat its predecessor on both sets. A peer row points to the teacher’s version. First numeric checks use the training median as the reference.
 
-> S73 sale 7 / S73 sale 7 / S54 deposit 6 / S78 sale 13 / S78 sale 13. Revenue from unique sales?
+## Earlier experiments
 
-Atlas returned **13** and missed sale S73. Counting S73 and S78 once each gives **7 + 13 = 20**. The deposit is a different transaction type.
+[08 · Method selection](v001.json) · [10.2 · Paired results](v002.json) · [Reading the scores](../../METHOD.md)
 
-[See answer 1 in the recorded set](v001.json#L6)
-
-## What Atlas kept
-
-The rewrite went from **7/8** at selection to **5/8** at confirmation. It later scored 7/8 on the final set. The decision stayed frozen. A future test should include different sales with identical amounts.
-
-| Test | Alone | Selected | Decision |
-|:---|---:|---:|---:|
-| 08 · Unique sales | 3/8 | 3/8 | Set aside |
-| 13 · Delivery evidence | 6/8 | 6/8 | Set aside |
-
-<details>
-<summary>Test 08 · Compare the candidate with the unaided model</summary>
-
-| Stage | Alone | Revised |
-|:---|---:|---:|
-| Selection | 5/8 | 7/8 |
-| Confirmation | 2/8 | 5/8 |
-| Final test | 3/8 | 7/8 |
-
-The final cases were held back until selection closed. The comparison includes the candidate even when the resident set it aside.
-
-</details>
-
----
-
-[Back to the motel](../../README.md) · [Next journal · Delta](../delta/README.md)
+[Pico](../pico/README.md) · [Delta](../delta/README.md) · [Prism](../prism/README.md) · [Lyra](../lyra/README.md) · [Spark](../spark/README.md)

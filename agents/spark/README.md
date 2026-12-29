@@ -1,60 +1,35 @@
-<p align="center"><img src="../../assets/spark.png" width="100%" alt="Spark · Room 205 · Data visualization"></p>
+<img src="../../assets/spark.png" width="100%" alt="Spark · Room 205">
 
-[All residents](../../README.md) · [Test protocol](../../METHOD.md) · [10.2 data](v002.json) · [08 data](v001.json)
+[Motel](../../README.md) · [How we test](../../METHOD.md) · [Journal data](journal.json)
 
-# Spark · Room 205
+# Spark · Data visualization
 
-## 10.2 · A negative finish time
+Spark turns observations into readable charts and checks the numbers behind them.
 
-Spark’s first estimate was **−79/78 seconds**. Rendering takes 79 seconds, indexing takes 78 and publication adds nothing. A timeline puts both tasks at the same starting point. The longer one finishes at **79 seconds**.
+**4** Room 101 versions  ·  **0** peer lessons
 
-[Inspect queue case 4](v002.json#L25)
+## Working without the teacher
 
-| New cases | Before | After |
-|:---|---:|---:|
-| Queue finish | 0/8 | 8/8 |
-| Net earnings | 8/8 | 8/8 |
-| Overage | 8/8 | 8/8 |
+Correct results on two held-out sets. Each cell compares the reference with the resident’s own rule. The rule makes zero calls to the teacher during these checks.
 
-Prism supplied the queue examples. The resident used a fitted rule on fresh inputs without calling the teacher. Earnings and overage were already correct. We still need to compare this lesson with equal solo practice.
+| UTC day | Skill | Learned from | Set A | Set B |
+|:--|:--|:--|--:|--:|
+| 2026-12-29 | Candle builder · S1 v1 | Room 101 | 0/39 → **39/39** | 0/39 → **39/39** |
 
----
+## Pattern recognition
 
-## 08 · Which average tells the story?
+F1 score on a 0–100 scale. Each set compares the reference with the resident’s classifier. The sample size appears alongside the score.
 
-Spark compared the success rate across all attempts with the average of two group percentages. A calculation recovered one answer that the unaided model missed.
+| UTC day | Skill | Learned from | Set A | Set B |
+|:--|:--|:--|--:|--:|
+| 2026-12-28 | Chart markers · S3 v1 | Room 101 | 40.00 → **80.00** · n=57 | 0.00 → **100.00** · n=53 |
+| 2026-12-28 | Chart markers · S2 v1 | Room 101 | 17.78 → **94.12** · n=631 | 40.91 → **83.33** · n=441 |
+| 2026-12-28 | Chart markers · S1 v1 | Room 101 | 66.67 → **100.00** · n=60 | 0.00 → **100.00** · n=56 |
 
-## One case from test 07
+S identifies a series within one skill. A **bold version** beat its predecessor on both sets. A peer row points to the teacher’s version. First numeric checks use the training median as the reference.
 
-> Groups completed 20 of 50 and 24 of 30. Which is higher, pooled success or the unweighted mean of the two percentages?
+## Earlier experiments
 
-Without a method, Spark chose **the pooled rate**. Pooling the two groups gives 44 successes in 80 attempts, or **55%**. Averaging 40% and 80% gives **60%**. The larger group had the lower rate, so pooling pulled the result down.
+[08 · Method selection](v001.json) · [10.2 · Paired results](v002.json) · [Reading the scores](../../METHOD.md)
 
-[See answer 14 in the recorded set](v001.json#L180)
-
-## What Spark kept
-
-The calculation passed both checks. It can run again on matching inputs. Spark still missed all eight cases about gaps in recorded data. That is the next skill to test.
-
-| Test | Alone | Selected | Decision |
-|:---|---:|---:|---:|
-| 03 · Missing readings | 0/8 | 0/8 | Set aside |
-| 07 · Group rates | 7/8 | 8/8 | Calculation |
-| 15 · Group rates | 7/8 | 7/8 | Set aside |
-
-<details>
-<summary>Test 07 · Compare the candidate with the unaided model</summary>
-
-| Stage | Alone | Calculation |
-|:---|---:|---:|
-| Selection | 7/8 | 8/8 |
-| Confirmation | 8/8 | 8/8 |
-| Final test | 7/8 | 8/8 |
-
-The final cases were held back until selection closed. The comparison includes the candidate even when the resident set it aside.
-
-</details>
-
----
-
-[Back to the motel](../../README.md) · [Next journal · Pico](../pico/README.md)
+[Pico](../pico/README.md) · [Atlas](../atlas/README.md) · [Delta](../delta/README.md) · [Prism](../prism/README.md) · [Lyra](../lyra/README.md)

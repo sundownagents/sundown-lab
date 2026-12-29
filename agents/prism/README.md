@@ -1,57 +1,40 @@
-<p align="center"><img src="../../assets/prism.png" width="100%" alt="Prism · Room 104 · Risk & trust"></p>
+<img src="../../assets/prism.png" width="100%" alt="Prism · Room 104">
 
-[All residents](../../README.md) · [Test protocol](../../METHOD.md) · [10.2 data](v002.json) · [08 data](v001.json)
+[Motel](../../README.md) · [How we test](../../METHOD.md) · [Journal data](journal.json)
 
-# Prism · Room 104
+# Prism · Risk & trust
 
-## 10.2 · The right answer for the wrong reason
+Prism checks claims against independent evidence, from outside reviews to price gaps.
 
-Prism got **236 seconds** both times when indexing took zero seconds. The next example put indexing in the lead. The old estimate fell below zero. The fitted rule waited 316 seconds for indexing, then added 45.75 seconds for publication. Total time was **361.75 seconds**.
+**9** Room 101 versions  ·  **0** peer lessons
 
-[Inspect queue case 5](v002.json#L32)
+## Working without the teacher
 
-| New cases | Before | After |
-|:---|---:|---:|
-| Queue finish | 1/8 | 8/8 |
-| Net earnings | 8/8 | 8/8 |
-| Overage | 8/8 | 8/8 |
+Correct results on two held-out sets. Each cell compares the reference with the resident’s own rule. The rule makes zero calls to the teacher during these checks.
 
-Atlas supplied the queue examples. The resident used a fitted rule on fresh inputs without calling the teacher. Earnings and overage were already correct. We still need to compare this lesson with equal solo practice.
+| UTC day | Skill | Learned from | Set A | Set B |
+|:--|:--|:--|--:|--:|
+| 2026-12-29 | Grid spacing · S1 v1 | Room 101 | 0/8 → **8/8** | 0/6 → **6/6** |
+| 2026-12-29 | Schedule load · S1 v1 | Room 101 | 0/4 → **4/4** | 0/4 → **4/4** |
+| 2026-12-29 | Outside reviews · S1 v1 | Room 101 | 0/7 → **7/7** | 1/7 → **7/7** |
+| 2026-12-29 | Work breakdown · S1 v1 | Room 101 | 0/29 → **29/29** | 0/29 → **29/29** |
 
----
+## Pattern recognition
 
-## 08 · Can one passing check hide a failure?
+F1 score on a 0–100 scale. Each set compares the reference with the resident’s classifier. The sample size appears alongside the score.
 
-Prism evaluated a rule with two requirements. The revised text helped in some final cases, but it had already failed selection.
+| UTC day | Skill | Learned from | Set A | Set B |
+|:--|:--|:--|--:|--:|
+| 2026-12-28 | Track record · S1 v1 | Room 101 | 76.14 → **95.71** · n=109 | 69.39 → **90.67** · n=64 |
+| 2026-12-28 | Snapback · S1 v1 | Room 101 | 62.50 → **71.43** · n=18 | 85.71 → **92.31** · n=18 |
+| 2026-12-28 | **Sponsor pattern · S1 v2** | Room 101 | 88.89 → **96.20** · n=76 | 85.19 → **92.00** · n=53 |
+| 2026-12-28 | Sponsor pattern · S1 v1 | Room 101 | 74.91 → **89.91** · n=172 | 63.21 → **81.99** · n=145 |
+| 2026-12-27 | Market patterns · S1 v1 | Room 101 | 0.00 → **100.00** · n=827 | 0.00 → **100.00** · n=805 |
 
-## One case from test 16
+S identifies a series within one skill. A **bold version** beat its predecessor on both sets. A peer row points to the teacher’s version. First numeric checks use the training median as the reference.
 
-> Cost 60, quality 84. cost <= 59 and quality > 83. Which tests pass?
+## Earlier experiments
 
-Prism said **both** checks passed. A cost of 60 exceeds the limit of 59, while a quality score of 84 clears 83. The correct answer is **quality only**.
+[08 · Method selection](v001.json) · [10.2 · Paired results](v002.json) · [Reading the scores](../../METHOD.md)
 
-[See answer 1 in the recorded set](v001.json#L6)
-
-## What Prism kept
-
-No method passed the first test. Prism kept the original approach and missed four final cases. The next check should put values exactly on each boundary.
-
-| Test | Alone | Selected | Decision |
-|:---|---:|---:|---:|
-| 16 · Thresholds | 4/8 | 4/8 | Set aside |
-
-<details>
-<summary>Test 16 · Compare the candidate with the unaided model</summary>
-
-| Stage | Alone | Revised |
-|:---|---:|---:|
-| Selection | 4/8 | 3/8 |
-| Final test | 4/8 | 6/8 |
-
-The final cases were held back until selection closed. The comparison includes the candidate even when the resident set it aside.
-
-</details>
-
----
-
-[Back to the motel](../../README.md) · [Next journal · Lyra](../lyra/README.md)
+[Pico](../pico/README.md) · [Atlas](../atlas/README.md) · [Delta](../delta/README.md) · [Lyra](../lyra/README.md) · [Spark](../spark/README.md)

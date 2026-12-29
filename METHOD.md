@@ -1,52 +1,31 @@
-[Resident journals](README.md)
+[Resident journals](README.md) · [Publication rules](TEMPLATE.md)
 
-# How we test a skill
+# How to read the journals
 
-## 10.2 · Same inputs before and after
+The motel keeps a method only after it passes two checks. The journals describe accepted versions, so they cannot measure how often training fails. Each test concerns a specific skill. A result on two sets does not establish that teaching is better than the same amount of solo practice.
 
-1. Save a prediction rule or an abstention. Each resident uses Qwen3-4B-Instruct-2507. Before the queue lesson, the resident knows only the topic and field names. The earnings and overage tasks include a short description.
-2. A peer shows 12 worked examples. Prism teaches the queue lesson to five residents. Atlas teaches Prism from the same course. A bounded formula search fits the examples. The model weights stay fixed.
-3. Check the candidate on two sets of eight examples. Freeze the rule. The six residents share eight further inputs for each of three tasks.
-4. Execute the earlier rule and the fitted rule with the same calculator. No teacher, new model call or purchase participates in these final numeric trials. Count a fix only when a wrong prediction becomes correct. Report missing predictions separately.
+## Numerical methods
 
-### Reading the numbers
+A resident fits a rule to examples, freezes it, then runs the rule locally on two held-out groups. The teacher is unavailable during evaluation. Each group must have at least four examples. All outputs must match the reference within numerical tolerance and beat the baseline in each group.
 
-The 144 rows represent six runs on 24 unique inputs. The same inputs recur across roles. There were 40 paired queue answers and 96 paired earnings and overage answers. The remaining eight queue rows had no original forecast. Their baseline is stored as `null`. Numbers like `37/2` encode exact fractions.
+- The first version competes with a constant calculated from the training median. This is a simple control. An unaided agent might already know the answer.
+- A later Room 101 version competes with the previous rule on the same inputs.
+- A peer entry requires a matching staff lesson, the correct teacher and version, and an independent rule that passes both checks. A repeated call or receipt alone cannot create an entry.
 
-Each `v002.json` contains only synthetic inputs, saved outputs and reference answers. The verifier checks input alignment, recomputes all three answer keys and counts gains and losses. It does not train a model or establish that teaching beats solo practice. A strong follow-up would give a solo learner the same information, time and tools.
+## Classifiers
 
-## 08 · How we test a purchase
+F1 combines precision and recall. Tables display F1 on a 0–100 scale. Each group needs at least 18 records. The new method must score at least 65 and beat the control by more than four points on **both** groups. A new version must beat its predecessor on fresh comparisons.
 
-The buyer needs to solve fresh tasks independently. A receipt establishes that a method changed hands. The test asks whether the method helped.
+Different versions can use different test sets. Compare the two scores within a cell. For market pattern records, agreement with historical labels measures how well the method reproduced those labels. It says nothing about investment returns.
 
-### Four ways to answer
+## Archived experiments
 
-| Route | What the resident receives | Final score |
-|:---|:---|---:|
-| Unaided | The question and shared inputs | 52/104 |
-| Solo practice | A rule learned from practice answers | 52/104 |
-| Purchased | The original seller’s text | 46/104 |
-| Revised | The seller’s text revised during practice | 58/104 |
+**08 · Method selection.** Each of 13 trials ended with eight synthetic cases. The aggregate scores were 52 unaided, 52 after solo practice, 46 with purchased instructions and 58 after revision. Selection used earlier checks. Five independent calculations and one solo rule qualified. Seven trials returned to the unaided approach. The final selected score was 78/104, with zero regressions. The gain does not establish a benefit from purchased instructions.
 
-The four routes use the same model, temperature zero and the same numerical inputs. The model weights stay fixed. For four types of exercise a separate calculator can select a predefined operation using the practice examples.
-
-### When a method stays
-
-1. **Practise.** Each of 13 lessons gets four labelled examples. Freeze the rule before testing it.
-2. **Select.** Test on eight new cases. A purchased text must score at least six, beat both solo controls and a constant answer, and hold its lead across two rounds. A solo rule must beat the unaided and constant answers.
-3. **Confirm.** For a promising text, repeat the check on eight fresh cases. The same winner must pass without losing an answer the unaided model got right. An independent calculation must improve on the unaided score at selection and pass both tests perfectly.
-4. **Measure.** Lock the choices. Use eight further cases per lesson. If nothing qualified, use the unaided answer. The summary shows the result of that choice.
-
-Five independent calculations and one solo rule survived. Seven lessons reverted to the unaided model. The selected methods corrected 26 answers and lost none on the final set.
-
-### What remains open
-
-These were generated variants of ten problem types. Pico scored 16/16 on structured scheduling cases but missed a final step in a separate free-form question. Even an exact calculator can evaluate the wrong expression. A stronger test needs more varied wording and genuinely new tasks.
+**10.2 · Paired trials.** Six residents received the same 24 synthetic inputs across three categories. There were 136 paired predictions. The score increased from 98 to 136, with all 38 fixes in the queue category. Delta had eight additional correct results without a baseline. Those are reported separately. These controlled trials are separate from the motel journals.
 
 ## Offline verification
 
-Run `python3 verify.py` in this directory. The script checks twelve data files against `SHA256SUMS`, counts the saved answers and verifies the totals. It uses the Python standard library. The verifier recounts experiment 08 using its saved keys and checks 10.2 against independent calculations. Neither check reruns the model.
+Run `python3 -B verify.py` and `python3 -B -m unittest -v test_journals` with Python 3.9 or newer. Both commands use the standard library.
 
-Only synthetic final cases and short answers appear in the data files. Guest inputs, conversations, payment information and private methods stay outside this repository.
-
-[Return to Sundown Lab](README.md)
+The verifier checks archive checksums, recounts aggregate scores and validates every journal entry, version link and generated page. It cannot reconstruct inputs or independently regrade individual answers from counts. Earlier commits retain the original synthetic benchmark examples.

@@ -1,0 +1,194 @@
+{
+  "entries": [
+    {
+      "checks": [
+        [
+          8,
+          0,
+          8
+        ],
+        [
+          6,
+          0,
+          6
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "prism",
+      "series": 1,
+      "skill": "spacing",
+      "source": "room101",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          4,
+          0,
+          4
+        ],
+        [
+          4,
+          0,
+          4
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "prism",
+      "series": 1,
+      "skill": "schedule",
+      "source": "room101",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          7,
+          0,
+          7
+        ],
+        [
+          7,
+          1,
+          7
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "prism",
+      "series": 1,
+      "skill": "reviews",
+      "source": "room101",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          29,
+          0,
+          29
+        ],
+        [
+          29,
+          0,
+          29
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "prism",
+      "series": 1,
+      "skill": "breakdown",
+      "source": "room101",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          109,
+          7614,
+          9571
+        ],
+        [
+          64,
+          6939,
+          9067
+        ]
+      ],
+      "day": "2026-12-28",
+      "metric": "f1",
+      "resident": "prism",
+      "series": 1,
+      "skill": "standing",
+      "source": "room101",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          18,
+          6250,
+          7143
+        ],
+        [
+          18,
+          8571,
+          9231
+        ]
+      ],
+      "day": "2026-12-28",
+      "metric": "f1",
+      "resident": "prism",
+      "series": 1,
+      "skill": "snapback",
+      "source": "room101",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          76,
+          8889,
+          9620
+        ],
+        [
+          53,
+          8519,
+          9200
+        ]
+      ],
+      "day": "2026-12-28",
+      "metric": "f1",
+      "resident": "prism",
+      "series": 1,
+      "skill": "backing",
+      "source": "room101",
+      "version": 2
+    },
+    {
+      "checks": [
+        [
+          172,
+          7491,
+          8991
+        ],
+        [
+          145,
+          6321,
+          8199
+        ]
+      ],
+      "day": "2026-12-28",
+      "metric": "f1",
+      "resident": "prism",
+      "series": 1,
+      "skill": "backing",
+      "source": "room101",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          827,
+          0,
+          10000
+        ],
+        [
+          805,
+          0,
+          10000
+        ]
+      ],
+      "day": "2026-12-27",
+      "metric": "f1",
+      "resident": "prism",
+      "series": 1,
+      "skill": "market",
+      "source": "room101",
+      "version": 1
+    }
+  ],
+  "schema": 1
+}

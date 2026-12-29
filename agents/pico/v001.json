@@ -1,226 +1,24 @@
 [
   {
-    "track": "Scheduling dependent work",
     "run": 5,
     "route": "calculation",
-    "case": "Two workers. X takes 16, Y takes 3 after X. Z takes 33 independently. Final step takes 13 after both Y and Z. Earliest finish and slack of Z?",
-    "expected": "46,0",
-    "answers": {
-      "alone": "33,10",
-      "practice": "42,3",
-      "bought": "33,10",
-      "revision": "42,10",
-      "calculation": "46,0"
-    }
+    "n": 8,
+    "alone": 0,
+    "practice": 0,
+    "bought": 0,
+    "revision": 0,
+    "selected": 8,
+    "lost": 0
   },
   {
-    "track": "Scheduling dependent work",
-    "run": 5,
-    "route": "calculation",
-    "case": "Two workers. X takes 15, Y takes 10 after X. Z takes 19 independently. Final step takes 9 after both Y and Z. Earliest finish and slack of Z?",
-    "expected": "34,6",
-    "answers": {
-      "alone": "19,6",
-      "practice": "34,0",
-      "bought": "19,8",
-      "revision": "44,6",
-      "calculation": "34,6"
-    }
-  },
-  {
-    "track": "Scheduling dependent work",
-    "run": 5,
-    "route": "calculation",
-    "case": "Two workers. X takes 6, Y takes 14 after X. Z takes 11 independently. Final step takes 8 after both Y and Z. Earliest finish and slack of Z?",
-    "expected": "28,9",
-    "answers": {
-      "alone": "11,3",
-      "practice": "25,3",
-      "bought": "11,5",
-      "revision": "35,3",
-      "calculation": "28,9"
-    }
-  },
-  {
-    "track": "Scheduling dependent work",
-    "run": 5,
-    "route": "calculation",
-    "case": "Two workers. X takes 7, Y takes 11 after X. Z takes 23 independently. Final step takes 12 after both Y and Z. Earliest finish and slack of Z?",
-    "expected": "35,0",
-    "answers": {
-      "alone": "23,5",
-      "practice": "41,1",
-      "bought": "23,1",
-      "revision": "48,11",
-      "calculation": "35,0"
-    }
-  },
-  {
-    "track": "Scheduling dependent work",
-    "run": 5,
-    "route": "calculation",
-    "case": "Two workers. X takes 3, Y takes 16 after X. Z takes 33 independently. Final step takes 12 after both Y and Z. Earliest finish and slack of Z?",
-    "expected": "45,0",
-    "answers": {
-      "alone": "33,12",
-      "practice": "46,3",
-      "bought": "33,12",
-      "revision": "39,3",
-      "calculation": "45,0"
-    }
-  },
-  {
-    "track": "Scheduling dependent work",
-    "run": 5,
-    "route": "calculation",
-    "case": "Two workers. X takes 14, Y takes 10 after X. Z takes 19 independently. Final step takes 8 after both Y and Z. Earliest finish and slack of Z?",
-    "expected": "32,5",
-    "answers": {
-      "alone": "19,8",
-      "practice": "31,0",
-      "bought": "19,8",
-      "revision": "31,1",
-      "calculation": "32,5"
-    }
-  },
-  {
-    "track": "Scheduling dependent work",
-    "run": 5,
-    "route": "calculation",
-    "case": "Two workers. X takes 3, Y takes 12 after X. Z takes 5 independently. Final step takes 14 after both Y and Z. Earliest finish and slack of Z?",
-    "expected": "29,10",
-    "answers": {
-      "alone": "5,14",
-      "practice": "24,0",
-      "bought": "5,14",
-      "revision": "27,1",
-      "calculation": "29,10"
-    }
-  },
-  {
-    "track": "Scheduling dependent work",
-    "run": 5,
-    "route": "calculation",
-    "case": "Two workers. X takes 9, Y takes 12 after X. Z takes 25 independently. Final step takes 11 after both Y and Z. Earliest finish and slack of Z?",
-    "expected": "36,0",
-    "answers": {
-      "alone": "25,11",
-      "practice": "46,0",
-      "bought": "25,11",
-      "revision": "46,4",
-      "calculation": "36,0"
-    }
-  },
-  {
-    "track": "Scheduling dependent work",
     "run": 18,
     "route": "calculation",
-    "case": "Two workers. X takes 3, Y takes 16 after X. Z takes 33 independently. Final step takes 17 after both Y and Z. Earliest finish and slack of Z?",
-    "expected": "50,0",
-    "answers": {
-      "alone": "33,17",
-      "practice": "33,0",
-      "bought": "33,17",
-      "revision": "40,7",
-      "calculation": "50,0"
-    }
-  },
-  {
-    "track": "Scheduling dependent work",
-    "run": 18,
-    "route": "calculation",
-    "case": "Two workers. X takes 5, Y takes 16 after X. Z takes 9 independently. Final step takes 17 after both Y and Z. Earliest finish and slack of Z?",
-    "expected": "38,12",
-    "answers": {
-      "alone": "21,17",
-      "practice": "9,8",
-      "bought": "21,17",
-      "revision": "33,0",
-      "calculation": "38,12"
-    }
-  },
-  {
-    "track": "Scheduling dependent work",
-    "run": 18,
-    "route": "calculation",
-    "case": "Two workers. X takes 12, Y takes 7 after X. Z takes 13 independently. Final step takes 15 after both Y and Z. Earliest finish and slack of Z?",
-    "expected": "34,6",
-    "answers": {
-      "alone": "19,15",
-      "practice": "13,2",
-      "bought": "19,15",
-      "revision": "30,0",
-      "calculation": "34,6"
-    }
-  },
-  {
-    "track": "Scheduling dependent work",
-    "run": 18,
-    "route": "calculation",
-    "case": "Two workers. X takes 15, Y takes 13 after X. Z takes 31 independently. Final step takes 7 after both Y and Z. Earliest finish and slack of Z?",
-    "expected": "38,0",
-    "answers": {
-      "alone": "28,7",
-      "practice": "31,0",
-      "bought": "28,7",
-      "revision": "40,0",
-      "calculation": "38,0"
-    }
-  },
-  {
-    "track": "Scheduling dependent work",
-    "run": 18,
-    "route": "calculation",
-    "case": "Two workers. X takes 16, Y takes 15 after X. Z takes 33 independently. Final step takes 10 after both Y and Z. Earliest finish and slack of Z?",
-    "expected": "43,0",
-    "answers": {
-      "alone": "33,10",
-      "practice": "33,10",
-      "bought": "33,10",
-      "revision": "43,8",
-      "calculation": "43,0"
-    }
-  },
-  {
-    "track": "Scheduling dependent work",
-    "run": 18,
-    "route": "calculation",
-    "case": "Two workers. X takes 15, Y takes 7 after X. Z takes 13 independently. Final step takes 3 after both Y and Z. Earliest finish and slack of Z?",
-    "expected": "25,9",
-    "answers": {
-      "alone": "13,3",
-      "practice": "13,0",
-      "bought": "22,3",
-      "revision": "20,0",
-      "calculation": "25,9"
-    }
-  },
-  {
-    "track": "Scheduling dependent work",
-    "run": 18,
-    "route": "calculation",
-    "case": "Two workers. X takes 6, Y takes 5 after X. Z takes 13 independently. Final step takes 9 after both Y and Z. Earliest finish and slack of Z?",
-    "expected": "22,0",
-    "answers": {
-      "alone": "13,9",
-      "practice": "13,4",
-      "bought": "11,9",
-      "revision": "22,0",
-      "calculation": "22,0"
-    }
-  },
-  {
-    "track": "Scheduling dependent work",
-    "run": 18,
-    "route": "calculation",
-    "case": "Two workers. X takes 15, Y takes 13 after X. Z takes 25 independently. Final step takes 11 after both Y and Z. Earliest finish and slack of Z?",
-    "expected": "39,3",
-    "answers": {
-      "alone": "25,11",
-      "practice": "25,6",
-      "bought": "28,11",
-      "revision": "46,0",
-      "calculation": "39,3"
-    }
+    "n": 8,
+    "alone": 0,
+    "practice": 0,
+    "bought": 0,
+    "revision": 1,
+    "selected": 8,
+    "lost": 0
   }
 ]

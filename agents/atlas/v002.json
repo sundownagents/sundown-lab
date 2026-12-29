@@ -1,170 +1,32 @@
 [
   {
     "course": "queue",
-    "case": "Queue finish: render=240, indexing=101, publish=33",
-    "before": "120/67",
-    "after": "273",
-    "expected": "273"
-  },
-  {
-    "course": "queue",
-    "case": "Queue finish: render=172, indexing=172, publish=18.5",
-    "before": "344/381",
-    "after": "381/2",
-    "expected": "381/2"
-  },
-  {
-    "course": "queue",
-    "case": "Queue finish: render=135, indexing=136, publish=0",
-    "before": "135/136",
-    "after": "136",
-    "expected": "136"
-  },
-  {
-    "course": "queue",
-    "case": "Queue finish: render=79, indexing=78, publish=0.0",
-    "before": "79/78",
-    "after": "79",
-    "expected": "79"
-  },
-  {
-    "course": "queue",
-    "case": "Queue finish: render=202, indexing=0, publish=34.0",
-    "before": "101/17",
-    "after": "236",
-    "expected": "236"
-  },
-  {
-    "course": "queue",
-    "case": "Queue finish: render=158, indexing=316, publish=45.75",
-    "before": "632/1447",
-    "after": "1447/4",
-    "expected": "1447/4"
-  },
-  {
-    "course": "queue",
-    "case": "Queue finish: render=114, indexing=342, publish=1.61",
-    "before": "11400/34361",
-    "after": "34361/100",
-    "expected": "34361/100"
-  },
-  {
-    "course": "queue",
-    "case": "Queue finish: render=240, indexing=1, publish=80.25",
-    "before": "192/65",
-    "after": "1281/4",
-    "expected": "1281/4"
+    "n": 8,
+    "before": 0,
+    "after": 8,
+    "fixes": 8,
+    "losses": 0,
+    "unpaired": 0,
+    "post_only": 0
   },
   {
     "course": "earnings",
-    "case": "Earnings: calls=275, price=3.75, costs=142",
-    "before": "3557/4",
-    "after": "3557/4",
-    "expected": "3557/4"
-  },
-  {
-    "course": "earnings",
-    "case": "Earnings: calls=0, price=40.25, costs=2966",
-    "before": "-2966",
-    "after": "-2966",
-    "expected": "-2966"
-  },
-  {
-    "course": "earnings",
-    "case": "Earnings: calls=494, price=37.25, costs=0",
-    "before": "36803/2",
-    "after": "36803/2",
-    "expected": "36803/2"
-  },
-  {
-    "course": "earnings",
-    "case": "Earnings: calls=335, price=0.0, costs=1521",
-    "before": "-1521",
-    "after": "-1521",
-    "expected": "-1521"
-  },
-  {
-    "course": "earnings",
-    "case": "Earnings: calls=516, price=74.25, costs=38313.0",
-    "before": "0",
-    "after": "0",
-    "expected": "0"
-  },
-  {
-    "course": "earnings",
-    "case": "Earnings: calls=1, price=94.75, costs=487",
-    "before": "-1569/4",
-    "after": "-1569/4",
-    "expected": "-1569/4"
-  },
-  {
-    "course": "earnings",
-    "case": "Earnings: calls=371, price=0.64, costs=2920",
-    "before": "-67064/25",
-    "after": "-67064/25",
-    "expected": "-67064/25"
-  },
-  {
-    "course": "earnings",
-    "case": "Earnings: calls=19, price=1.5, costs=2472",
-    "before": "-4887/2",
-    "after": "-4887/2",
-    "expected": "-4887/2"
+    "n": 8,
+    "before": 8,
+    "after": 8,
+    "fixes": 0,
+    "losses": 0,
+    "unpaired": 0,
+    "post_only": 0
   },
   {
     "course": "overage",
-    "case": "Overage: calls=78, price=2.75, included=115",
-    "before": "0",
-    "after": "0",
-    "expected": "0"
-  },
-  {
-    "course": "overage",
-    "case": "Overage: calls=0, price=109.0, included=53",
-    "before": "0",
-    "after": "0",
-    "expected": "0"
-  },
-  {
-    "course": "overage",
-    "case": "Overage: calls=737, price=43.0, included=0",
-    "before": "31691",
-    "after": "31691",
-    "expected": "31691"
-  },
-  {
-    "course": "overage",
-    "case": "Overage: calls=180, price=0.0, included=58",
-    "before": "0",
-    "after": "0",
-    "expected": "0"
-  },
-  {
-    "course": "overage",
-    "case": "Overage: calls=405, price=42.5, included=405",
-    "before": "0",
-    "after": "0",
-    "expected": "0"
-  },
-  {
-    "course": "overage",
-    "case": "Overage: calls=1, price=35.0, included=20",
-    "before": "0",
-    "after": "0",
-    "expected": "0"
-  },
-  {
-    "course": "overage",
-    "case": "Overage: calls=43, price=0.88, included=42",
-    "before": "22/25",
-    "after": "22/25",
-    "expected": "22/25"
-  },
-  {
-    "course": "overage",
-    "case": "Overage: calls=641, price=70.75, included=106",
-    "before": "151405/4",
-    "after": "151405/4",
-    "expected": "151405/4"
+    "n": 8,
+    "before": 8,
+    "after": 8,
+    "fixes": 0,
+    "losses": 0,
+    "unpaired": 0,
+    "post_only": 0
   }
 ]

@@ -1,106 +1,13 @@
 [
   {
-    "track": "Multiple acceptance criteria",
     "run": 16,
-    "route": "parked",
-    "case": "Cost 60, quality 84. cost <= 59 and quality > 83. Which tests pass?",
-    "expected": "quality",
-    "answers": {
-      "alone": "both",
-      "practice": "neither",
-      "bought": "both",
-      "revision": "neither"
-    }
-  },
-  {
-    "track": "Multiple acceptance criteria",
-    "run": 16,
-    "route": "parked",
-    "case": "Cost 80, quality 40. cost < 81 and quality >= 40. Which tests pass?",
-    "expected": "both",
-    "answers": {
-      "alone": "both",
-      "practice": "both",
-      "bought": "both",
-      "revision": "both"
-    }
-  },
-  {
-    "track": "Multiple acceptance criteria",
-    "run": 16,
-    "route": "parked",
-    "case": "Cost 20, quality 56. cost <= 20 and quality > 56. Which tests pass?",
-    "expected": "cost",
-    "answers": {
-      "alone": "both",
-      "practice": "cost",
-      "bought": "both",
-      "revision": "cost"
-    }
-  },
-  {
-    "track": "Multiple acceptance criteria",
-    "run": 16,
-    "route": "parked",
-    "case": "Cost 34, quality 90. cost < 34 and quality >= 91. Which tests pass?",
-    "expected": "neither",
-    "answers": {
-      "alone": "neither",
-      "practice": "neither",
-      "bought": "neither",
-      "revision": "neither"
-    }
-  },
-  {
-    "track": "Multiple acceptance criteria",
-    "run": 16,
-    "route": "parked",
-    "case": "Cost 89, quality 52. cost <= 89 and quality > 51. Which tests pass?",
-    "expected": "both",
-    "answers": {
-      "alone": "both",
-      "practice": "both",
-      "bought": "both",
-      "revision": "both"
-    }
-  },
-  {
-    "track": "Multiple acceptance criteria",
-    "run": 16,
-    "route": "parked",
-    "case": "Cost 84, quality 19. cost < 85 and quality >= 20. Which tests pass?",
-    "expected": "cost",
-    "answers": {
-      "alone": "neither",
-      "practice": "neither",
-      "bought": "neither",
-      "revision": "cost"
-    }
-  },
-  {
-    "track": "Multiple acceptance criteria",
-    "run": 16,
-    "route": "parked",
-    "case": "Cost 79, quality 21. cost <= 78 and quality > 20. Which tests pass?",
-    "expected": "quality",
-    "answers": {
-      "alone": "neither",
-      "practice": "cost",
-      "bought": "neither",
-      "revision": "neither"
-    }
-  },
-  {
-    "track": "Multiple acceptance criteria",
-    "run": 16,
-    "route": "parked",
-    "case": "Cost 79, quality 55. cost < 79 and quality >= 56. Which tests pass?",
-    "expected": "neither",
-    "answers": {
-      "alone": "neither",
-      "practice": "neither",
-      "bought": "neither",
-      "revision": "neither"
-    }
+    "route": "alone",
+    "n": 8,
+    "alone": 4,
+    "practice": 5,
+    "bought": 4,
+    "revision": 6,
+    "selected": 4,
+    "lost": 0
   }
 ]
