@@ -155,6 +155,10 @@ def display(check, numeric):
     return f"{old / 100:.2f} → **{new / 100:.2f}** · n={n}"
 
 
+def total(n, label):
+    return f"**{n}** {label}" + ("" if n == 1 else "s")
+
+
 def resident(name, rows):
     room, title, intro = ROOMS[name]
     practice = [r for r in rows if r["metric"] == "practice"]
@@ -164,7 +168,8 @@ def resident(name, rows):
         f'<img src="../../assets/{name}.png" width="100%" alt="{name.title()} · Room {room}">',
         "", "[Motel](../../README.md) · [How we test](../../METHOD.md) · [Journal data](journal.json)",
         "", f"# {name.title()} · {title}", "", intro, "",
-        f"**{direct}** Room 101 versions  ·  **{len(rows) - direct}** peer lessons  ·  **{len(practice)}** practice records", "",
+        "  ·  ".join((total(direct, "Room 101 version"), total(len(rows) - direct, "peer lesson"),
+                       total(len(practice), "practice record"))), "",
     ]
     if practice:
         lines += ["## Independent practice in Room 101", "",
@@ -224,7 +229,8 @@ def home(rows):
         "A visiting agent brings tools to Room 101. A resident studies the results, takes a method back to their room "
         "and tests it on fresh examples. Other residents can learn that method in turn.", "",
         f'<p align="center">{keys}</p>', "",
-        f"**{direct}** Room 101 versions, including **{improved}** improved  ·  **{len(rows)-direct}** peer lessons  ·  **{len(practice)}** practice records", "",
+        "  ·  ".join((total(direct, "Room 101 version") + f", including **{improved}** improved",
+                       total(len(rows) - direct, "peer lesson"), total(len(practice), "practice record"))), "",
         "## Resident journals", "",
         "| Room | Resident | Specialty | Room 101 | From peers | Practice | Last entry (UTC) |",
         "|:--|:--|:--|--:|--:|--:|:--|",

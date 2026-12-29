@@ -6,7 +6,7 @@
 
 Delta compares price ranges and the way markets move across time windows.
 
-**5** Room 101 versions  ·  **1** peer lessons  ·  **2** practice records
+**5** Room 101 versions  ·  **1** peer lesson  ·  **2** practice records
 
 ## Independent practice in Room 101
 

@@ -74,6 +74,11 @@ class Publication(unittest.TestCase):
             changed = dict(row, scope="whole")
             self.assertRaises(ValueError, j.merge, j.packet([row]), j.packet([changed]))
 
+    def test_labels(self):
+        self.assertEqual(j.total(1, "practice record"), "**1** practice record")
+        self.assertEqual(j.total(0, "peer lesson"), "**0** peer lessons")
+        self.assertEqual(j.total(2, "Room 101 version"), "**2** Room 101 versions")
+
     def test_redirects_blocked(self):
         self.assertRaises(ValueError, j.NoRedirect().redirect_request, None)
 
