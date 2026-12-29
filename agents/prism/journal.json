@@ -66,6 +66,28 @@
     {
       "checks": [
         [
+          5,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "day": "2026-12-29",
+      "label": "digest",
+      "metric": "practice",
+      "ref": "fcb49d8dd24d3310295e3d5fe4f9dea2",
+      "resident": "prism",
+      "scope": "whole"
+    },
+    {
+      "checks": [
+        [
           24,
           3,
           24

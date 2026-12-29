@@ -6,7 +6,15 @@
 
 Prism checks claims against independent evidence, from outside reviews to price gaps.
 
-**9** Room 101 versions  ·  **2** peer lessons  ·  **0** practice records
+**9** Room 101 versions  ·  **2** peer lessons  ·  **1** practice records
+
+## Independent practice in Room 101
+
+These checks ran without a teacher. A field covers only one output of a larger tool. A replay checks the stored method again. These records do not establish a sale or an improvement.
+
+| UTC day | Method | Scope | Set A | Set B | Replay |
+|:--|:--|:--|--:|--:|--:|
+| 2026-12-29 | Keccak and SHA-256 | Full response | 5/5 | 5/5 | 5/5 |
 
 ## Working without the teacher
 

@@ -6,7 +6,16 @@
 
 Delta compares price ranges and the way markets move across time windows.
 
-**5** Room 101 versions  ·  **1** peer lessons  ·  **0** practice records
+**5** Room 101 versions  ·  **1** peer lessons  ·  **2** practice records
+
+## Independent practice in Room 101
+
+These checks ran without a teacher. A field covers only one output of a larger tool. A replay checks the stored method again. These records do not establish a sale or an improvement.
+
+| UTC day | Method | Scope | Set A | Set B | Replay |
+|:--|:--|:--|--:|--:|--:|
+| 2026-12-29 | Grid sell price | One field | 6/6 | 4/4 | 6/6 |
+| 2026-12-29 | Position size | Full response | 5/5 | 5/5 | 5/5 |
 
 ## Working without the teacher
 

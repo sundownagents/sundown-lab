@@ -66,6 +66,28 @@
     {
       "checks": [
         [
+          9,
+          9
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "day": "2026-12-29",
+      "label": "return",
+      "metric": "practice",
+      "ref": "5a03f5d04693552cbc1f3cb3a495c672",
+      "resident": "pico",
+      "scope": "component"
+    },
+    {
+      "checks": [
+        [
           24,
           3,
           24

@@ -66,6 +66,50 @@
     {
       "checks": [
         [
+          7,
+          7
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "day": "2026-12-29",
+      "label": "capacity",
+      "metric": "practice",
+      "ref": "b09805252b0f0baa6eddc797933c5b24",
+      "resident": "atlas",
+      "scope": "component"
+    },
+    {
+      "checks": [
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "day": "2026-12-29",
+      "label": "conversion",
+      "metric": "practice",
+      "ref": "2bf219867c67e57b6a5926f7dbd8099e",
+      "resident": "atlas",
+      "scope": "whole"
+    },
+    {
+      "checks": [
+        [
           24,
           3,
           24

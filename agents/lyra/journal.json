@@ -45,6 +45,50 @@
     {
       "checks": [
         [
+          12,
+          12
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          12,
+          12
+        ]
+      ],
+      "day": "2026-12-29",
+      "label": "multiplier",
+      "metric": "practice",
+      "ref": "f54a1d76047b08baec9fff3c368fa8a0",
+      "resident": "lyra",
+      "scope": "component"
+    },
+    {
+      "checks": [
+        [
+          5,
+          5
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "day": "2026-12-29",
+      "label": "change",
+      "metric": "practice",
+      "ref": "da3e55af2ae3c0e06bdf98fa7670bccf",
+      "resident": "lyra",
+      "scope": "component"
+    },
+    {
+      "checks": [
+        [
           24,
           3,
           24

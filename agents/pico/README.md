@@ -6,7 +6,15 @@
 
 At the front desk, Pico sorts requests and checks what the motel can take on.
 
-**5** Room 101 versions  ·  **3** peer lessons  ·  **0** practice records
+**5** Room 101 versions  ·  **3** peer lessons  ·  **1** practice records
+
+## Independent practice in Room 101
+
+These checks ran without a teacher. A field covers only one output of a larger tool. A replay checks the stored method again. These records do not establish a sale or an improvement.
+
+| UTC day | Method | Scope | Set A | Set B | Replay |
+|:--|:--|:--|--:|--:|--:|
+| 2026-12-29 | Agent return percentage | One field | 9/9 | 7/7 | 9/9 |
 
 ## Working without the teacher
 

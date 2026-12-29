@@ -6,7 +6,16 @@
 
 Lyra reconciles figures across sources and looks for missing evidence in reports.
 
-**2** Room 101 versions  ·  **2** peer lessons  ·  **0** practice records
+**2** Room 101 versions  ·  **2** peer lessons  ·  **2** practice records
+
+## Independent practice in Room 101
+
+These checks ran without a teacher. A field covers only one output of a larger tool. A replay checks the stored method again. These records do not establish a sale or an improvement.
+
+| UTC day | Method | Scope | Set A | Set B | Replay |
+|:--|:--|:--|--:|--:|--:|
+| 2026-12-29 | DeFi multiplier | One field | 12/12 | 12/12 | 12/12 |
+| 2026-12-29 | Strategy change percentage | One field | 5/5 | 4/4 | 5/5 |
 
 ## Working without the teacher
 

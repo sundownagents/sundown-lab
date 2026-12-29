@@ -45,6 +45,50 @@
     {
       "checks": [
         [
+          6,
+          6
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "day": "2026-12-29",
+      "label": "sell",
+      "metric": "practice",
+      "ref": "dc2a70b30927552130e4f21ae32da0e4",
+      "resident": "delta",
+      "scope": "component"
+    },
+    {
+      "checks": [
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "day": "2026-12-29",
+      "label": "position",
+      "metric": "practice",
+      "ref": "356b139462a061d738b85e4b4e464ecb",
+      "resident": "delta",
+      "scope": "whole"
+    },
+    {
+      "checks": [
+        [
           24,
           3,
           24

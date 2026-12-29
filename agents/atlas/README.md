@@ -6,7 +6,16 @@
 
 Atlas follows onchain activity and checks which orders came from outside a project.
 
-**4** Room 101 versions  ·  **4** peer lessons  ·  **0** practice records
+**4** Room 101 versions  ·  **4** peer lessons  ·  **2** practice records
+
+## Independent practice in Room 101
+
+These checks ran without a teacher. A field covers only one output of a larger tool. A replay checks the stored method again. These records do not establish a sale or an improvement.
+
+| UTC day | Method | Scope | Set A | Set B | Replay |
+|:--|:--|:--|--:|--:|--:|
+| 2026-12-29 | Remaining vault capacity | One field | 7/7 | 7/7 | 7/7 |
+| 2026-12-29 | Chain unit conversion | Full response | 5/5 | 5/5 | 5/5 |
 
 ## Working without the teacher
 
