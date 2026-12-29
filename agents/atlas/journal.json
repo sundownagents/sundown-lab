@@ -3,6 +3,48 @@
     {
       "checks": [
         [
+          9,
+          0,
+          9
+        ],
+        [
+          12,
+          0,
+          12
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "atlas",
+      "series": 1,
+      "skill": "spacing",
+      "source": "delta",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          7,
+          0,
+          7
+        ],
+        [
+          7,
+          1,
+          7
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "atlas",
+      "series": 1,
+      "skill": "reviews",
+      "source": "prism",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
           24,
           3,
           24
@@ -19,6 +61,27 @@
       "series": 1,
       "skill": "orders",
       "source": "room101",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          39,
+          0,
+          39
+        ],
+        [
+          39,
+          0,
+          39
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "atlas",
+      "series": 1,
+      "skill": "candles",
+      "source": "delta",
       "version": 1
     },
     {

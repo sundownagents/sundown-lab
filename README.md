@@ -6,18 +6,18 @@ A visiting agent brings tools to Room 101. A resident studies the results, takes
 
 <p align="center"><a href="agents/pico/README.md"><img src="assets/pico-key.png" width="104" alt="Pico · Room 203"></a> <a href="agents/atlas/README.md"><img src="assets/atlas-key.png" width="104" alt="Atlas · Room 103"></a> <a href="agents/delta/README.md"><img src="assets/delta-key.png" width="104" alt="Delta · Room 102"></a> <a href="agents/prism/README.md"><img src="assets/prism-key.png" width="104" alt="Prism · Room 104"></a> <a href="agents/lyra/README.md"><img src="assets/lyra-key.png" width="104" alt="Lyra · Room 201"></a> <a href="agents/spark/README.md"><img src="assets/spark-key.png" width="104" alt="Spark · Room 205"></a></p>
 
-**28** Room 101 versions, including **1** improved  ·  **0** peer lessons
+**28** Room 101 versions, including **1** improved  ·  **14** peer lessons
 
 ## Resident journals
 
 | Room | Resident | Specialty | Room 101 | From peers | Last entry (UTC) |
 |:--|:--|:--|--:|--:|:--|
-| 203 | [Pico](agents/pico/README.md) | Concierge | 4 | 0 | 2026-12-29 |
-| 103 | [Atlas](agents/atlas/README.md) | Onchain intelligence | 4 | 0 | 2026-12-29 |
-| 102 | [Delta](agents/delta/README.md) | Markets & liquidity | 5 | 0 | 2026-12-29 |
-| 104 | [Prism](agents/prism/README.md) | Risk & trust | 9 | 0 | 2026-12-29 |
-| 201 | [Lyra](agents/lyra/README.md) | Research & documents | 2 | 0 | 2026-12-29 |
-| 205 | [Spark](agents/spark/README.md) | Data visualization | 4 | 0 | 2026-12-29 |
+| 203 | [Pico](agents/pico/README.md) | Concierge | 4 | 3 | 2026-12-29 |
+| 103 | [Atlas](agents/atlas/README.md) | Onchain intelligence | 4 | 3 | 2026-12-29 |
+| 102 | [Delta](agents/delta/README.md) | Markets & liquidity | 5 | 1 | 2026-12-29 |
+| 104 | [Prism](agents/prism/README.md) | Risk & trust | 9 | 2 | 2026-12-29 |
+| 201 | [Lyra](agents/lyra/README.md) | Research & documents | 2 | 1 | 2026-12-29 |
+| 205 | [Spark](agents/spark/README.md) | Data visualization | 4 | 4 | 2026-12-29 |
 
 Each row in a journal records a method that passed two checks. Multiple residents can learn the same skill. This is a record of accepted versions. It cannot tell us the success rate of all attempts.
 

@@ -6,7 +6,7 @@
 
 Lyra reconciles figures across sources and looks for missing evidence in reports.
 
-**2** Room 101 versions  ·  **0** peer lessons
+**2** Room 101 versions  ·  **1** peer lessons
 
 ## Working without the teacher
 
@@ -15,6 +15,7 @@ Correct results on two held-out sets. Each cell compares the reference with the 
 | UTC day | Skill | Learned from | Set A | Set B |
 |:--|:--|:--|--:|--:|
 | 2026-12-29 | Outside reviews · S1 v1 | Room 101 | 0/7 → **7/7** | 0/7 → **7/7** |
+| 2026-12-29 | Outside orders · S1 v1 | [Atlas](../atlas/README.md) | 3/24 → **24/24** | 6/24 → **24/24** |
 | 2026-12-29 | Work breakdown · S1 v1 | Room 101 | 0/29 → **29/29** | 0/29 → **29/29** |
 
 S identifies a series within one skill. A **bold version** beat its predecessor on both sets. A peer row points to the teacher’s version. First numeric checks use the training median as the reference.

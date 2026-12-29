@@ -45,6 +45,69 @@
     {
       "checks": [
         [
+          24,
+          3,
+          24
+        ],
+        [
+          24,
+          6,
+          24
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "pico",
+      "series": 1,
+      "skill": "orders",
+      "source": "atlas",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          39,
+          0,
+          39
+        ],
+        [
+          39,
+          0,
+          39
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "pico",
+      "series": 1,
+      "skill": "candles",
+      "source": "delta",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          29,
+          1,
+          29
+        ],
+        [
+          29,
+          4,
+          29
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "pico",
+      "series": 1,
+      "skill": "breakdown",
+      "source": "atlas",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
           422,
           1333,
           8750

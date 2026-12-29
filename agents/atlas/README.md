@@ -6,7 +6,7 @@
 
 Atlas follows onchain activity and checks which orders came from outside a project.
 
-**4** Room 101 versions  ·  **0** peer lessons
+**4** Room 101 versions  ·  **3** peer lessons
 
 ## Working without the teacher
 
@@ -14,7 +14,10 @@ Correct results on two held-out sets. Each cell compares the reference with the 
 
 | UTC day | Skill | Learned from | Set A | Set B |
 |:--|:--|:--|--:|--:|
+| 2026-12-29 | Grid spacing · S1 v1 | [Delta](../delta/README.md) | 0/9 → **9/9** | 0/12 → **12/12** |
+| 2026-12-29 | Outside reviews · S1 v1 | [Prism](../prism/README.md) | 0/7 → **7/7** | 1/7 → **7/7** |
 | 2026-12-29 | Outside orders · S1 v1 | Room 101 | 3/24 → **24/24** | 6/24 → **24/24** |
+| 2026-12-29 | Candle builder · S1 v1 | [Delta](../delta/README.md) | 0/39 → **39/39** | 0/39 → **39/39** |
 | 2026-12-29 | Work breakdown · S1 v1 | Room 101 | 1/29 → **29/29** | 4/29 → **29/29** |
 
 ## Pattern recognition

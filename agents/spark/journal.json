@@ -3,6 +3,69 @@
     {
       "checks": [
         [
+          9,
+          0,
+          9
+        ],
+        [
+          12,
+          0,
+          12
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "spark",
+      "series": 1,
+      "skill": "spacing",
+      "source": "delta",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          4,
+          0,
+          4
+        ],
+        [
+          4,
+          0,
+          4
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "spark",
+      "series": 1,
+      "skill": "schedule",
+      "source": "pico",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          24,
+          3,
+          24
+        ],
+        [
+          24,
+          6,
+          24
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "spark",
+      "series": 1,
+      "skill": "orders",
+      "source": "atlas",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
           39,
           0,
           39
@@ -19,6 +82,27 @@
       "series": 1,
       "skill": "candles",
       "source": "room101",
+      "version": 1
+    },
+    {
+      "checks": [
+        [
+          29,
+          1,
+          29
+        ],
+        [
+          29,
+          4,
+          29
+        ]
+      ],
+      "day": "2026-12-29",
+      "metric": "matches",
+      "resident": "spark",
+      "series": 1,
+      "skill": "breakdown",
+      "source": "atlas",
       "version": 1
     },
     {

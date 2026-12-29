@@ -6,7 +6,7 @@
 
 Delta compares price ranges and the way markets move across time windows.
 
-**5** Room 101 versions  ·  **0** peer lessons
+**5** Room 101 versions  ·  **1** peer lessons
 
 ## Working without the teacher
 
@@ -16,6 +16,7 @@ Correct results on two held-out sets. Each cell compares the reference with the 
 |:--|:--|:--|--:|--:|
 | 2026-12-29 | Grid spacing · S1 v1 | Room 101 | 0/9 → **9/9** | 0/12 → **12/12** |
 | 2026-12-29 | Schedule load · S1 v1 | Room 101 | 1/4 → **4/4** | 1/4 → **4/4** |
+| 2026-12-29 | Outside orders · S1 v1 | [Atlas](../atlas/README.md) | 3/24 → **24/24** | 6/24 → **24/24** |
 | 2026-12-29 | Candle builder · S1 v1 | Room 101 | 0/39 → **39/39** | 0/39 → **39/39** |
 
 ## Pattern recognition

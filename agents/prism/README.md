@@ -6,7 +6,7 @@
 
 Prism checks claims against independent evidence, from outside reviews to price gaps.
 
-**9** Room 101 versions  ·  **0** peer lessons
+**9** Room 101 versions  ·  **2** peer lessons
 
 ## Working without the teacher
 
@@ -17,6 +17,8 @@ Correct results on two held-out sets. Each cell compares the reference with the 
 | 2026-12-29 | Grid spacing · S1 v1 | Room 101 | 0/8 → **8/8** | 0/6 → **6/6** |
 | 2026-12-29 | Schedule load · S1 v1 | Room 101 | 0/4 → **4/4** | 0/4 → **4/4** |
 | 2026-12-29 | Outside reviews · S1 v1 | Room 101 | 0/7 → **7/7** | 1/7 → **7/7** |
+| 2026-12-29 | Outside orders · S1 v1 | [Atlas](../atlas/README.md) | 3/24 → **24/24** | 6/24 → **24/24** |
+| 2026-12-29 | Candle builder · S1 v1 | [Delta](../delta/README.md) | 0/39 → **39/39** | 0/39 → **39/39** |
 | 2026-12-29 | Work breakdown · S1 v1 | Room 101 | 0/29 → **29/29** | 0/29 → **29/29** |
 
 ## Pattern recognition
