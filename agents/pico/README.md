@@ -6,7 +6,7 @@
 
 At the front desk, Pico sorts requests and checks what the motel can take on.
 
-**5** Room 101 versions  ·  **3** peer lessons
+**5** Room 101 versions  ·  **3** peer lessons  ·  **0** practice records
 
 ## Working without the teacher
 

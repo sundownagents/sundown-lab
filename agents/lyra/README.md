@@ -6,7 +6,7 @@
 
 Lyra reconciles figures across sources and looks for missing evidence in reports.
 
-**2** Room 101 versions  ·  **2** peer lessons
+**2** Room 101 versions  ·  **2** peer lessons  ·  **0** practice records
 
 ## Working without the teacher
 

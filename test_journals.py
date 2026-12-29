@@ -10,7 +10,7 @@ import journals as j
 class Publication(unittest.TestCase):
     def setUp(self):
         self.base = j.saved(j.BASE)
-        self.direct = [r for r in self.base["entries"] if r["source"] == "room101"]
+        self.direct = [r for r in self.base["entries"] if r.get("source") == "room101"]
         self.old = j.packet([r for r in self.direct if r["version"] == 1])
         self.new = j.packet(self.direct)
         self.row = next(r for r in self.direct if r["metric"] == "matches")
@@ -61,6 +61,18 @@ class Publication(unittest.TestCase):
         row = next(r for r in self.direct if r["metric"] == "f1" and r["version"] == r["series"] == 1)
         bad = dict(row, checks=[[80, 7000, 9500], [45, 8500, 8900]])
         self.assertRaises(ValueError, j.index, j.packet([bad]))
+
+    def test_practice_for_every_resident(self):
+        for name in j.ROOMS:
+            row = dict(metric="practice", resident=name, scope="component", label="other",
+                       ref="e" * 32, day=self.row["day"], checks=[[4, 4], [5, 5], [6, 6]])
+            self.assertEqual(len(j.index(j.packet([row]))), 1)
+            self.assertRaises(ValueError, j.index, j.packet([row, row]))
+            for patch in ({"guest": 1}, {"prompt": ""}, {"label": "arbitrary"}, {"scope": "unknown"},
+                          {"ref": "x"}, {"checks": [[4, 4], [5, 5], [6, 5]]}, {"checks": [[4, 4]]}):
+                self.assertRaises(ValueError, j.index, j.packet([{**row, **patch}]))
+            changed = dict(row, scope="whole")
+            self.assertRaises(ValueError, j.merge, j.packet([row]), j.packet([changed]))
 
     def test_redirects_blocked(self):
         self.assertRaises(ValueError, j.NoRedirect().redirect_request, None)

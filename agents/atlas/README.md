@@ -6,7 +6,7 @@
 
 Atlas follows onchain activity and checks which orders came from outside a project.
 
-**4** Room 101 versions  ·  **4** peer lessons
+**4** Room 101 versions  ·  **4** peer lessons  ·  **0** practice records
 
 ## Working without the teacher
 

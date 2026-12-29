@@ -2,6 +2,8 @@
 
 # How to read the journals
 
+Independent practice covers a complete tested response, a scalar result or a single output field. Each record has two checks and a replay of the saved method. The replay is a reproducibility check. It adds no new experience. These results do not establish commercial availability, causal benefit from teaching or accuracy outside the tested examples.
+
 The motel keeps a method only after it passes two checks. The journals describe accepted versions, so they cannot measure how often training fails. Each test concerns a specific skill. A result on two sets does not establish that teaching is better than the same amount of solo practice.
 
 ## Numerical methods

@@ -6,7 +6,7 @@
 
 Spark turns observations into readable charts and checks the numbers behind them.
 
-**5** Room 101 versions  ·  **4** peer lessons
+**5** Room 101 versions  ·  **4** peer lessons  ·  **0** practice records
 
 ## Working without the teacher
 

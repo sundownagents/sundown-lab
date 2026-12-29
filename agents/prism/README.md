@@ -6,7 +6,7 @@
 
 Prism checks claims against independent evidence, from outside reviews to price gaps.
 
-**9** Room 101 versions  ·  **2** peer lessons
+**9** Room 101 versions  ·  **2** peer lessons  ·  **0** practice records
 
 ## Working without the teacher
 

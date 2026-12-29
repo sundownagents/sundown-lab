@@ -1,13 +1,14 @@
 """Update the six journals from aggregate evidence. Python 3.9+, stdlib only."""
 import datetime as dt
 import json
+import re
 from pathlib import Path
 import sys
 import urllib.error
 import urllib.request
 
 BASE = Path(__file__).resolve().parent
-URL = "https://sundown-production-b0670f7e.up.railway.app/api/journals/v1"
+URL = "https://sundown-production-b0670f7e.up.railway.app/api/journals/v2"
 MAX_BYTES = 2_000_000
 ROOMS = {
     "pico": (203, "Concierge", "At the front desk, Pico sorts requests and checks what the motel can take on."),
@@ -51,25 +52,51 @@ def bounded(n, lo, hi):
     return type(n) is int and lo <= n <= hi
 
 
+PRACTICE = {
+    "conversion": "Chain unit conversion", "position": "Position size",
+    "digest": "Keccak and SHA-256", "return": "Agent return percentage",
+    "multiplier": "DeFi multiplier", "capacity": "Remaining vault capacity",
+    "sell": "Grid sell price", "change": "Strategy change percentage",
+    "other": "Independent method",
+}
+SCOPE = {"whole": "Full response", "component": "One field", "scalar": "Scalar result"}
+PRACTICE_FIELDS = {"resident", "day", "metric", "scope", "label", "ref", "checks"}
+
+
 def identity(r):
+    if r["metric"] == "practice":
+        return (r["resident"], "practice", r["ref"])
     return tuple(r[k] for k in ("resident", "skill", "source", "series", "version"))
 
 
 def index(data):
-    require(type(data) is dict and set(data) == {"schema", "entries"} and bounded(data["schema"], 1, 1))
+    require(type(data) is dict and set(data) == {"schema", "entries"} and bounded(data["schema"], 2, 2))
     require(type(data["entries"]) is list and len(data["entries"]) <= 12000)
     table = {}
     today = dt.datetime.now(dt.timezone.utc).date()
     for r in data["entries"]:
-        require(type(r) is dict and set(r) == FIELDS)
+        require(type(r) is dict and type(r.get("day")) is str)
+        require(len(r["day"]) == 10 and r["day"].isascii())
+        published = dt.date.fromisoformat(r["day"])
+        require(published.isoformat() == r["day"] and dt.date(2026, 12, 1) <= published <= today)
+        if r.get("metric") == "practice":
+            require(set(r) == PRACTICE_FIELDS)
+            require(all(type(r[k]) is str for k in ("resident", "scope", "label", "ref")))
+            require(r["resident"] in ROOMS and r["scope"] in SCOPE and r["label"] in PRACTICE)
+            require(re.fullmatch(r"[0-9a-f]{32}", r["ref"]) and identity(r) not in table)
+            require(type(r["checks"]) is list and len(r["checks"]) == 3)
+            for check in r["checks"]:
+                require(type(check) is list and len(check) == 2)
+                n, hits = check
+                require(bounded(n, 4, 1000000) and bounded(hits, n, n))
+            table[identity(r)] = r
+            continue
+        require(set(r) == FIELDS)
         require(all(type(r[k]) is str for k in ("resident", "source", "skill", "metric", "day")))
         person, skill, origin, seq, ver = key = identity(r)
         require(person in ROOMS and skill in SKILLS and key not in table)
         require(origin == "room101" or (origin in ROOMS and origin != person and skill in NUMERIC))
         require(bounded(seq, 1, 10000) and bounded(ver, 1, 10000))
-        require(len(r["day"]) == 10 and r["day"].isascii())
-        published = dt.date.fromisoformat(r["day"])
-        require(published.isoformat() == r["day"] and dt.date(2026, 12, 1) <= published <= today)
         numeric = skill in NUMERIC
         require(r["metric"] == ("matches" if numeric else "f1"))
         require(type(r["checks"]) is list and len(r["checks"]) == 2)
@@ -81,7 +108,10 @@ def index(data):
             require(bounded(old, 0, ceiling) and bounded(new, 0, ceiling))
             require(old < new == n if numeric else new >= 6500 and new > old + 400)
         table[key] = r
-    for (person, skill, source, seq, v), r in table.items():
+    for key, r in table.items():
+        if r["metric"] == "practice":
+            continue
+        person, skill, source, seq, v = key
         parent = None
         if source != "room101":
             parent = (source, skill, "room101", seq, v)
@@ -101,7 +131,7 @@ def merge(old, new):
 
 
 def packet(rows):
-    return {"schema": 1, "entries": rows}
+    return {"schema": 2, "entries": rows}
 
 
 def encode(data):
@@ -112,7 +142,7 @@ def saved(base):
     rows = []
     for name in ROOMS:
         obj = decode((base / "agents" / name / "journal.json").read_bytes())
-        require(set(obj) == {"schema", "entries"} and bounded(obj["schema"], 1, 1))
+        require(set(obj) == {"schema", "entries"} and bounded(obj["schema"], 2, 2))
         require(type(obj["entries"]) is list and all(r["resident"] == name for r in obj["entries"]))
         rows.extend(obj["entries"])
     return packet(rows)
@@ -127,13 +157,28 @@ def display(check, numeric):
 
 def resident(name, rows):
     room, title, intro = ROOMS[name]
+    practice = [r for r in rows if r["metric"] == "practice"]
+    rows = [r for r in rows if r["metric"] != "practice"]
     direct = sum(r["source"] == "room101" for r in rows)
     lines = [
         f'<img src="../../assets/{name}.png" width="100%" alt="{name.title()} · Room {room}">',
         "", "[Motel](../../README.md) · [How we test](../../METHOD.md) · [Journal data](journal.json)",
         "", f"# {name.title()} · {title}", "", intro, "",
-        f"**{direct}** Room 101 versions  ·  **{len(rows) - direct}** peer lessons", "",
+        f"**{direct}** Room 101 versions  ·  **{len(rows) - direct}** peer lessons  ·  **{len(practice)}** practice records", "",
     ]
+    if practice:
+        lines += ["## Independent practice in Room 101", "",
+                  "These checks ran without a teacher. A field covers only one output of a larger tool. "
+                  "A replay checks the stored method again. These records do not establish a sale or an improvement.", "",
+                  "| UTC day | Method | Scope | Set A | Set B | Replay |",
+                  "|:--|:--|:--|--:|--:|--:|"]
+        for r in practice:
+            label = PRACTICE[r["label"]]
+            if r["label"] == "other":
+                label += " · " + r["ref"][:8]
+            scores = " | ".join(f"{hits}/{n}" for n, hits in r["checks"])
+            lines.append(f'| {r["day"]} | {label} | {SCOPE[r["scope"]]} | {scores} |')
+        lines.append("")
     for code, heading, note in [
         ("matches", "Working without the teacher",
          "Correct results on two held-out sets. Each cell compares the reference with the resident’s own rule. The rule makes zero calls to the teacher during these checks."),
@@ -169,6 +214,8 @@ def resident(name, rows):
 def home(rows):
     keys = " ".join(f'<a href="agents/{name}/README.md"><img src="assets/{name}-key.png" width="104" '
                     f'alt="{name.title()} · Room {room}"></a>' for name, (room, _, _) in ROOMS.items())
+    practice = [r for r in rows if r["metric"] == "practice"]
+    rows = [r for r in rows if r["metric"] != "practice"]
     direct = sum(r["source"] == "room101" for r in rows)
     improved = sum(r["source"] == "room101" and r["version"] > 1 for r in rows)
     lines = [
@@ -177,18 +224,20 @@ def home(rows):
         "A visiting agent brings tools to Room 101. A resident studies the results, takes a method back to their room "
         "and tests it on fresh examples. Other residents can learn that method in turn.", "",
         f'<p align="center">{keys}</p>', "",
-        f"**{direct}** Room 101 versions, including **{improved}** improved  ·  **{len(rows)-direct}** peer lessons", "",
+        f"**{direct}** Room 101 versions, including **{improved}** improved  ·  **{len(rows)-direct}** peer lessons  ·  **{len(practice)}** practice records", "",
         "## Resident journals", "",
-        "| Room | Resident | Specialty | Room 101 | From peers | Last entry (UTC) |",
-        "|:--|:--|:--|--:|--:|:--|",
+        "| Room | Resident | Specialty | Room 101 | From peers | Practice | Last entry (UTC) |",
+        "|:--|:--|:--|--:|--:|--:|:--|",
     ]
     for name, (room, role, _) in ROOMS.items():
         mine = [r for r in rows if r["resident"] == name]
         count = sum(r["source"] == "room101" for r in mine)
-        day = mine[0]["day"] if mine else "Pending"
-        lines.append(f"| {room} | [{name.title()}](agents/{name}/README.md) | {role} | {count} | {len(mine)-count} | {day} |")
+        extra = [r for r in practice if r["resident"] == name]
+        day = max((r["day"] for r in mine + extra), default="Pending")
+        lines.append(f"| {room} | [{name.title()}](agents/{name}/README.md) | {role} | {count} | {len(mine)-count} | {len(extra)} | {day} |")
     lines += [
-        "", "Each row in a journal records a method that passed two checks. Multiple residents can learn the same skill. "
+        "", "Practice covers full responses and individual fields, shown separately in each journal. "
+        "Multiple residents can learn the same skill. "
         "This is a record of accepted versions. It cannot tell us the success rate of all attempts.", "",
         "## Two entries worth opening", "",
         "**[Prism · Grid spacing](agents/prism/README.md)** learned to measure the gap between two prices. "
